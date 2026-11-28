@@ -29,8 +29,25 @@
   }
 
   /* ---------- Squish Counter & Audio Trigger ---------- */
+  function loadPersistedSquishes() {
+    try {
+      const saved = localStorage.getItem('jellyfoo_squishes');
+      if (saved) {
+        const parsed = parseInt(saved, 10);
+        if (!isNaN(parsed) && parsed > 0) {
+          squishes = parsed;
+          if (countEl) countEl.textContent = squishes;
+        }
+      }
+    } catch (_) {}
+  }
+  loadPersistedSquishes();
+
   function bumpSquishCount(hapticType = 'tap') {
     squishes++;
+    try {
+      localStorage.setItem('jellyfoo_squishes', squishes.toString());
+    } catch (_) {}
     triggerHaptic(hapticType);
     if (countEl) {
       countEl.textContent = squishes;
@@ -100,6 +117,9 @@
   if (resetBtn) {
     resetBtn.addEventListener('click', () => {
       squishes = 0;
+      try {
+        localStorage.removeItem('jellyfoo_squishes');
+      } catch (_) {}
       if (countEl) countEl.textContent = '0';
       if (window.JellyPhysics && window.JellyPhysics.resetPhysics) {
         window.JellyPhysics.resetPhysics();
