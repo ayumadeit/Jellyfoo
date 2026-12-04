@@ -11,6 +11,28 @@
   const randBtn = $('rand');
   const resetBtn = $('reset');
   const bubblesContainer = $('bubbles');
+  const toastEl = $('toast');
+
+  const MILESTONES = {
+    10: '✨ 10 squishes! warming up',
+    25: '🌸 25 squishes! soft & steady',
+    50: '🫧 50 squishes! jelly master',
+    100: '🎉 100 squishes! pure squish zen',
+    250: '💖 250 squishes! unstoppable wobble',
+    500: '👑 500 squishes! jelly royalty',
+    1000: '🌌 1,000 squishes! cosmic squish'
+  };
+  let toastTimer = null;
+
+  function showToast(message) {
+    if (!toastEl) return;
+    toastEl.textContent = message;
+    toastEl.classList.add('show');
+    if (toastTimer) clearTimeout(toastTimer);
+    toastTimer = setTimeout(() => {
+      toastEl.classList.remove('show');
+    }, 2400);
+  }
 
   /* ---------- Haptic Feedback (Vibration API) ---------- */
   function triggerHaptic(intensity = 'tap') {
@@ -57,6 +79,10 @@
     }
     if (window.JellyAudio && window.JellyAudio.chirp) {
       window.JellyAudio.chirp();
+    }
+    if (MILESTONES[squishes]) {
+      showToast(MILESTONES[squishes]);
+      triggerHaptic('bounce');
     }
   }
 
