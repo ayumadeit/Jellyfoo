@@ -155,6 +155,13 @@ nav {
   box-shadow: 0 4px 14px var(--shadow);
 }
 
+.logo:focus-visible,
+.pill:focus-visible,
+.sw button:focus-visible {
+  outline: 3px solid var(--plum);
+  outline-offset: 3px;
+}
+
 /* --------------------------------------------------------------------------
    Hero Section
    -------------------------------------------------------------------------- */
@@ -406,4 +413,33 @@ dialog p, dialog li {
 
 dialog ul {
   padding-left: 20px;
+}
+
+/* --------------------------------------------------------------------------
+   Reduced Motion Accessibility
+   -------------------------------------------------------------------------- */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  nav,
+  .logo i,
+  h1,
+  .hero p,
+  .hint,
+  .bubbles span,
+  .counter b.pop {
+    animation: none !important;
+  }
+
+  .bubbles {
+    display: none;
+  }
+
+  .pill,
+  .sw button,
+  .glow {
+    transition: none;
+  }
 }
