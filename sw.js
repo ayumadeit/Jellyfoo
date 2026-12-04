@@ -1,4 +1,4 @@
-const CACHE_NAME = 'jellyfoo-v1';
+const CACHE_NAME = 'jellyfoo-v2';
 const ASSETS_TO_CACHE = [
   './',
   'index.html',

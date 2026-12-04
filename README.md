@@ -23,6 +23,9 @@
   - 🍃 Minty Fresh
   - 🍓 Strawberry Milk
   - 🌌 Cosmic Jelly
+- **📳 Haptic & Milestone Feedback**: Mobile vibration feedback and celebratory toast banners at squish milestones (`10`, `25`, `50`, `100`, `250`, `500`, `1,000`).
+- **💾 Session Persistence & Offline PWA**: Saves your squish count and favorite jelly flavor in `localStorage`, and caches assets via Service Worker for offline play.
+- **♿ Accessibility First**: Keyboard navigation, focus-visible indicators, ARIA live regions, and `prefers-reduced-motion` support.
 - **☁️ Zero-Dependency Runtime**: Built with clean, vanilla HTML5, CSS3, and JavaScript, loading Three.js via CDN. Works out-of-the-box anywhere.
 
 ---
@@ -32,13 +35,16 @@
 ```
 jellyfoo/
 ├── index.html         # Semantic HTML5 skeleton, dialogs, accessibility
+├── favicon.svg        # Custom vector jelly icon
+├── manifest.json      # Progressive Web App manifest
+├── sw.js              # Offline-first Service Worker cache
 ├── css/
 │   └── style.css      # Pastel design system, glassmorphism, keyframe animations
 ├── js/
 │   ├── presets.js     # Color palettes and flavor definitions
 │   ├── physics.js     # Three.js scene, spring-damper physics, raycaster & mesh deformation
 │   ├── audio.js       # Procedural Web Audio API chirp synthesizer
-│   └── app.js         # UI coordinator, counters, swatches, and modals
+│   └── app.js         # UI coordinator, counters, swatches, haptics, and persistence
 ├── vercel.json        # One-click static deployment configuration
 ├── package.json       # Development scripts & metadata
 └── README.md          # Project documentation
