@@ -61,33 +61,56 @@
   }
 
   /* ---------- Swatches & Presets Generation ---------- */
+  function selectPreset(index, persist = true) {
+    const preset = window.PRESETS && window.PRESETS[index];
+    if (!preset) return;
+
+    const buttons = document.querySelectorAll('#sw button');
+    buttons.forEach((b, i) => {
+      const isSelected = i === index;
+      b.classList.toggle('on', isSelected);
+      b.setAttribute('aria-checked', isSelected.toString());
+    });
+
+    if (labelEl) labelEl.textContent = preset.n;
+    document.documentElement.style.setProperty('--glow', preset.c);
+
+    if (window.JellyPhysics && window.JellyPhysics.setPreset) {
+      window.JellyPhysics.setPreset(preset.c, preset.c, preset.e);
+    }
+
+    if (persist) {
+      try {
+        localStorage.setItem('jellyfoo_preset', index.toString());
+      } catch (_) {}
+    }
+  }
+
   function initColorSwatches() {
     if (!swatchesEl || !window.PRESETS) return;
 
+    let savedIndex = 0;
+    try {
+      const stored = parseInt(localStorage.getItem('jellyfoo_preset'), 10);
+      if (!isNaN(stored) && stored >= 0 && stored < window.PRESETS.length) {
+        savedIndex = stored;
+      }
+    } catch (_) {}
+
     window.PRESETS.forEach((preset, index) => {
       const btn = document.createElement('button');
+      btn.type = 'button';
       btn.title = preset.n;
+      btn.setAttribute('role', 'radio');
       btn.setAttribute('aria-label', preset.n);
+      btn.setAttribute('aria-checked', 'false');
       btn.style.background = `radial-gradient(circle at 30% 30%, rgba(255,255,255,0.5), transparent 40%), linear-gradient(135deg, ${preset.c}, ${preset.e})`;
 
-      btn.addEventListener('click', () => {
-        document.querySelectorAll('#sw button').forEach((b) => b.classList.remove('on'));
-        btn.classList.add('on');
-
-        if (labelEl) labelEl.textContent = preset.n;
-        document.documentElement.style.setProperty('--glow', preset.c);
-
-        if (window.JellyPhysics && window.JellyPhysics.setPreset) {
-          window.JellyPhysics.setPreset(preset.c, preset.c, preset.e);
-        }
-      });
-
-      if (index === 0) {
-        btn.classList.add('on');
-      }
-
+      btn.addEventListener('click', () => selectPreset(index, true));
       swatchesEl.appendChild(btn);
     });
+
+    selectPreset(savedIndex, false);
   }
 
   /* ---------- Action Buttons ---------- */
