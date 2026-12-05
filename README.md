@@ -15,7 +15,7 @@
   - **Tap / Click**: Immediate reactive bounce and poke impulse.
   - **Press & Drag**: Stretch the jelly along a 3D raycast plane, with an elastic snap-back upon release.
 - **🔊 Generative Sound Synthesizer**: Procedural chirpy squish audio generated in real time using the Web Audio API (sine oscillator + lowpass filter + pitch/gain envelope)—no external sound files required.
-- **🎨 7 Flavor Themes**:
+- **🎨 9 Flavor Themes**:
   - 🍬 Bubblegum Pink
   - 🫐 Blueberry Dream
   - 🍇 Grape Soda
@@ -23,6 +23,8 @@
   - 🍃 Minty Fresh
   - 🍓 Strawberry Milk
   - 🌌 Cosmic Jelly
+  - 🍵 Matcha Latte
+  - 🍋 Honey Lemon
 - **📳 Haptic & Milestone Feedback**: Mobile vibration feedback and celebratory toast banners at squish milestones (`10`, `25`, `50`, `100`, `250`, `500`, `1,000`).
 - **💾 Session Persistence & Offline PWA**: Saves your squish count and favorite jelly flavor in `localStorage`, and caches assets via Service Worker for offline play.
 - **♿ Accessibility First**: Keyboard navigation, focus-visible indicators, ARIA live regions, and `prefers-reduced-motion` support.
@@ -59,7 +61,7 @@ jellyfoo/
 | <kbd>Space</kbd> / <kbd>S</kbd> | Direct squish impulse & pop |
 | <kbd>R</kbd> | Trigger randomized bounce impulse |
 | <kbd>M</kbd> | Toggle Web Audio mute / sound on |
-| <kbd>1</kbd> – <kbd>7</kbd> | Switch jelly color flavor instantly |
+| <kbd>1</kbd> – <kbd>9</kbd> | Switch jelly color flavor instantly |
 
 ---
 
