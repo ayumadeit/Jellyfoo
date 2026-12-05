@@ -101,6 +101,9 @@
     if (labelEl) labelEl.textContent = preset.n;
     document.documentElement.style.setProperty('--glow', preset.c);
 
+    const themeMeta = document.querySelector('meta[name="theme-color"]');
+    if (themeMeta) themeMeta.setAttribute('content', preset.c);
+
     if (window.JellyPhysics && window.JellyPhysics.setPreset) {
       window.JellyPhysics.setPreset(preset.c, preset.c, preset.e);
     }
@@ -109,6 +112,14 @@
       try {
         localStorage.setItem('jellyfoo_preset', index.toString());
       } catch (_) {}
+      if (window.JellyPhysics && window.JellyPhysics.applyImpulse && typeof THREE !== 'undefined') {
+        const wobbleDir = new THREE.Vector3(0.4, 0.25, 0.85).normalize();
+        window.JellyPhysics.applyImpulse(wobbleDir, 2.4, 0.55);
+      }
+      if (window.JellyAudio && window.JellyAudio.chirp) {
+        window.JellyAudio.chirp();
+      }
+      triggerHaptic('tap');
     }
   }
 
