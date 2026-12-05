@@ -1,0 +1,19 @@
+# Contributing to jellyfoo
+
+Thanks for wanting to make **jellyfoo** even squishier!
+
+## Local Development
+
+No build step is required. Serve the root directory with any static file server:
+
+```bash
+npx serve .
+# or
+python -m http.server 8080
+```
+
+## Guidelines
+
+- Keep runtime dependencies at zero (vanilla HTML/CSS/JS + Three.js CDN).
+- Test JavaScript changes with `node -c <file>`.
+- Keep commits small, focused, and formatted with 2-space indentation.
