@@ -259,9 +259,9 @@
         V[j + 1] += ay * h;
         V[j + 2] += az * h;
 
-        D[j]     += V[j] * h;
-        D[j + 1] += V[j + 1] * h;
-        D[j + 2] += V[j + 2] * h;
+        D[j]     = Math.max(-1.4, Math.min(1.4, D[j] + V[j] * h));
+        D[j + 1] = Math.max(-1.4, Math.min(1.4, D[j + 1] + V[j + 1] * h));
+        D[j + 2] = Math.max(-1.4, Math.min(1.4, D[j + 2] + V[j + 2] * h));
       }
     }
 
