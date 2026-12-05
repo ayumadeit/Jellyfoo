@@ -187,6 +187,14 @@
     });
   });
 
+  document.querySelectorAll('dialog').forEach((dialog) => {
+    dialog.addEventListener('click', (e) => {
+      if (e.target === dialog) {
+        dialog.close();
+      }
+    });
+  });
+
   /* ---------- Floating Bubbles ---------- */
   function spawnBubbles() {
     if (!bubblesContainer) return;
