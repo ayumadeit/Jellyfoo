@@ -173,6 +173,10 @@ nav {
   box-shadow: 0 4px 14px var(--shadow);
 }
 
+.pill.solid:hover {
+  box-shadow: 0 8px 20px var(--shadow);
+}
+
 .logo:focus-visible,
 .pill:focus-visible,
 .sw button:focus-visible {
