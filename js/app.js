@@ -51,6 +51,12 @@
   }
 
   /* ---------- Squish Counter & Audio Trigger ---------- */
+  function updatePageTitle() {
+    document.title = squishes > 0
+      ? `(${squishes}) jellyfoo — squish your stress away.`
+      : 'jellyfoo — squish your stress away.';
+  }
+
   function loadPersistedSquishes() {
     try {
       const saved = localStorage.getItem('jellyfoo_squishes');
@@ -59,6 +65,7 @@
         if (!isNaN(parsed) && parsed > 0) {
           squishes = parsed;
           if (countEl) countEl.textContent = squishes;
+          updatePageTitle();
         }
       }
     } catch (_) {}
@@ -67,6 +74,7 @@
 
   function bumpSquishCount(hapticType = 'tap') {
     squishes++;
+    updatePageTitle();
     try {
       localStorage.setItem('jellyfoo_squishes', squishes.toString());
     } catch (_) {}
