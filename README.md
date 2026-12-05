@@ -62,6 +62,8 @@ jellyfoo/
 | <kbd>R</kbd> | Trigger randomized bounce impulse |
 | <kbd>M</kbd> | Toggle Web Audio mute / sound on |
 | <kbd>1</kbd> – <kbd>9</kbd> | Switch jelly color flavor instantly |
+| <kbd>←</kbd> / <kbd>→</kbd> | Cycle through jelly flavors |
+| <kbd>Esc</kbd> | Clear focus from active control |
 
 ---
 
