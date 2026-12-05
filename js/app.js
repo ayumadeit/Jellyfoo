@@ -258,6 +258,13 @@
       if (swButtons[idx]) {
         swButtons[idx].click();
       }
+    } else if (e.code === 'ArrowRight' || e.code === 'ArrowLeft') {
+      const swButtons = Array.from(document.querySelectorAll('#sw button'));
+      if (!swButtons.length) return;
+      const currentIdx = swButtons.findIndex((b) => b.classList.contains('on'));
+      const delta = e.code === 'ArrowRight' ? 1 : -1;
+      const nextIdx = (currentIdx + delta + swButtons.length) % swButtons.length;
+      swButtons[nextIdx].click();
     }
   });
 
