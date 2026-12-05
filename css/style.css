@@ -430,6 +430,16 @@ footer {
   line-height: 1.7;
 }
 
+footer .ver {
+  display: inline-block;
+  margin-left: 6px;
+  padding: 1px 8px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.7);
+  font-size: 12px;
+  font-weight: 600;
+}
+
 /* --------------------------------------------------------------------------
    Dialog & Modal System
    -------------------------------------------------------------------------- */
