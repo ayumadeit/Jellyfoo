@@ -7,6 +7,14 @@
   "background_color": "#FFF9F2",
   "theme_color": "#FF8FB8",
   "orientation": "portrait-primary",
+  "shortcuts": [
+    {
+      "name": "Squish Jelly",
+      "short_name": "Squish",
+      "description": "Open jellyfoo and start squishing",
+      "url": "./#play"
+    }
+  ],
   "icons": [
     {
       "src": "favicon.svg",
