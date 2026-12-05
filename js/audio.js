@@ -63,12 +63,19 @@
     osc.stop(now + 0.3);
   }
 
-  function toggleSound() {
-    soundOn = !soundOn;
+  function updateSoundButton() {
     if (soundBtn) {
       soundBtn.setAttribute('aria-pressed', soundOn.toString());
       soundBtn.innerHTML = soundOn ? '🔊 <span>sound on</span>' : '🔇 <span>sound off</span>';
     }
+  }
+
+  function toggleSound() {
+    soundOn = !soundOn;
+    updateSoundButton();
+    try {
+      localStorage.setItem('jellyfoo_sound', soundOn ? '1' : '0');
+    } catch (_) {}
     if (soundOn) {
       initAudioContext();
       playSquishChirp();
@@ -76,6 +83,13 @@
       audioCtx.suspend();
     }
   }
+
+  try {
+    if (localStorage.getItem('jellyfoo_sound') === '1') {
+      soundOn = true;
+      updateSoundButton();
+    }
+  } catch (_) {}
 
   if (soundBtn) {
     soundBtn.addEventListener('click', toggleSound);
