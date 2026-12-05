@@ -265,6 +265,8 @@
       const delta = e.code === 'ArrowRight' ? 1 : -1;
       const nextIdx = (currentIdx + delta + swButtons.length) % swButtons.length;
       swButtons[nextIdx].click();
+    } else if (e.code === 'Escape' && document.activeElement instanceof HTMLElement) {
+      document.activeElement.blur();
     }
   });
 
