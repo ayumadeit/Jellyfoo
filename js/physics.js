@@ -171,6 +171,16 @@
   canvas.addEventListener('pointercancel', releasePointer);
   canvas.addEventListener('pointerleave', () => { hover = null; });
   canvas.addEventListener('touchmove', (e) => e.preventDefault(), { passive: false });
+  canvas.addEventListener('dblclick', (e) => {
+    updateRayFromPointer(e);
+    const hit = getMeshIntersection();
+    if (!hit) return;
+    const localPt = mesh.worldToLocal(hit.point.clone()).normalize();
+    applyImpulse(localPt, 6.0, 0.55);
+    if (window.JellyApp && window.JellyApp.onSquish) {
+      window.JellyApp.onSquish('bounce');
+    }
+  });
 
   /* ---------- Responsive Resize ---------- */
   function onResize() {
