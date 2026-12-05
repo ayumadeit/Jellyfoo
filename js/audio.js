@@ -20,8 +20,10 @@
     }
   }
 
-  function playSquishChirp() {
-    if (!soundOn || !audioCtx) return;
+  function playSquishChirp(pitchScale = 1) {
+    if (!soundOn) return;
+    initAudioContext();
+    if (!audioCtx) return;
     const now = audioCtx.currentTime;
     if (now - lastSoundTime < 0.08) return; // Prevent acoustic clutter
     lastSoundTime = now;
@@ -35,7 +37,7 @@
     filter.frequency.value = 900;
 
     // Pleasant randomized springy pitch sweep
-    const baseFreq = 220 + Math.random() * 120;
+    const baseFreq = (220 + Math.random() * 120) * pitchScale;
     osc.frequency.setValueAtTime(baseFreq * 1.6, now);
     osc.frequency.exponentialRampToValueAtTime(baseFreq * 0.6, now + 0.22);
 
