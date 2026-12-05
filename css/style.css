@@ -57,6 +57,24 @@ body::before {
     radial-gradient(60% 50% at 50% 100%, rgba(169, 216, 255, 0.35), transparent 70%);
 }
 
+.skip-link {
+  position: absolute;
+  left: -9999px;
+  top: 12px;
+  z-index: 100;
+  padding: 8px 16px;
+  border-radius: 999px;
+  background: #fff;
+  color: var(--plum);
+  font-weight: 600;
+  text-decoration: none;
+  box-shadow: 0 6px 20px var(--shadow);
+}
+
+.skip-link:focus {
+  left: 16px;
+}
+
 /* --------------------------------------------------------------------------
    Navigation Bar
    -------------------------------------------------------------------------- */
