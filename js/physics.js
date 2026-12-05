@@ -310,6 +310,7 @@
   window.JellyPhysics = {
     applyImpulse,
     resetPhysics,
-    setPreset
+    setPreset,
+    isDragging: () => Boolean(drag)
   };
 })();
