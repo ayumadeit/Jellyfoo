@@ -241,7 +241,7 @@
       if (window.JellyAudio && window.JellyAudio.toggle) {
         window.JellyAudio.toggle();
       }
-    } else if (e.key >= '1' && e.key <= '7') {
+    } else if (e.key >= '1' && e.key <= '9') {
       const idx = parseInt(e.key, 10) - 1;
       const swButtons = document.querySelectorAll('#sw button');
       if (swButtons[idx]) {

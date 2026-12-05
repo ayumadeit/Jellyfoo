@@ -8,7 +8,9 @@ const PRESETS = [
   { n: 'Peachy Glow',     c: '#FFB98A', e: '#FFC4DD' },
   { n: 'Minty Fresh',     c: '#8EEBB8', e: '#A9D8FF' },
   { n: 'Strawberry Milk', c: '#FFB3C9', e: '#FFF9F2' },
-  { n: 'Cosmic Jelly',    c: '#7A5CFF', e: '#FF8FB8' }
+  { n: 'Cosmic Jelly',    c: '#7A5CFF', e: '#FF8FB8' },
+  { n: 'Matcha Latte',    c: '#A5E89E', e: '#FFF3B0' },
+  { n: 'Honey Lemon',     c: '#FFD97D', e: '#FFCBA4' }
 ];
 
 window.PRESETS = PRESETS;
