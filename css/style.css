@@ -466,6 +466,16 @@ dialog .pill.solid {
   margin-top: 8px;
 }
 
+kbd {
+  display: inline-block;
+  padding: 2px 6px;
+  font: 600 12px/1.2 Fredoka, monospace;
+  color: var(--plum);
+  background: #fff;
+  border-radius: 6px;
+  box-shadow: 0 2px 0 var(--shadow);
+}
+
 /* --------------------------------------------------------------------------
    Reduced Motion Accessibility
    -------------------------------------------------------------------------- */
