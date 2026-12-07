@@ -189,6 +189,7 @@
         localStorage.removeItem('jellyfoo_squishes');
       } catch (_) {}
       if (countEl) countEl.textContent = '0';
+      updatePageTitle();
       if (window.JellyPhysics && window.JellyPhysics.resetPhysics) {
         window.JellyPhysics.resetPhysics();
       }
