@@ -302,6 +302,7 @@
   /* Public App Interface */
   window.JellyApp = {
     onSquish: bumpSquishCount,
-    triggerHaptic: triggerHaptic
+    triggerHaptic: triggerHaptic,
+    getSquishCount: () => squishes
   };
 })();
