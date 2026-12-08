@@ -249,7 +249,7 @@
     if (e.target.tagName === 'INPUT' || e.target.tagName === 'TEXTAREA') return;
     if (document.querySelector('dialog[open]')) return;
 
-    if (e.code === 'Space' || e.code === 'KeyS') {
+    if (e.code === 'Space' || e.code === 'KeyS' || (e.code === 'Enter' && document.activeElement && document.activeElement.id === 'play')) {
       e.preventDefault();
       if (window.JellyPhysics && window.JellyPhysics.applyImpulse) {
         const centerVec = new THREE.Vector3(0, 0, 1);
