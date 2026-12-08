@@ -3,6 +3,7 @@
   "short_name": "jellyfoo",
   "description": "A tiny jelly digital fidget toy with soft 3D physics and generative audio.",
   "start_url": "./",
+  "scope": "./",
   "lang": "en",
   "dir": "ltr",
   "display": "standalone",
