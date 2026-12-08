@@ -311,6 +311,7 @@
     applyImpulse,
     resetPhysics,
     setPreset,
-    isDragging: () => Boolean(drag)
+    isDragging: () => Boolean(drag),
+    getVertexCount: () => N
   };
 })();
