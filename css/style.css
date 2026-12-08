@@ -250,6 +250,12 @@ h1 {
   margin-top: 0;
 }
 
+.play:focus-visible {
+  outline: 3px dashed var(--pink);
+  outline-offset: -8px;
+  border-radius: 28px;
+}
+
 .glow {
   position: absolute;
   left: 50%;
