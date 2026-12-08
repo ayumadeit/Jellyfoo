@@ -35,6 +35,7 @@
     osc.type = 'sine';
     filter.type = 'lowpass';
     filter.frequency.value = 900;
+    filter.Q.value = 1.2;
 
     // Pleasant randomized springy pitch sweep
     const baseFreq = (220 + Math.random() * 120) * pitchScale;
