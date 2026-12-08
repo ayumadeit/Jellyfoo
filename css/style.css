@@ -92,6 +92,7 @@ nav {
   backdrop-filter: blur(14px);
   -webkit-backdrop-filter: blur(14px);
   border-radius: 999px;
+  border: 1px solid rgba(255, 255, 255, 0.6);
   box-shadow: 0 8px 30px var(--shadow);
   z-index: 20;
   animation: drop 0.8s cubic-bezier(0.2, 1.4, 0.4, 1) both;
