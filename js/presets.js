@@ -11,7 +11,8 @@ const PRESETS = [
   { n: 'Cosmic Jelly',    c: '#7A5CFF', e: '#FF8FB8' },
   { n: 'Matcha Latte',    c: '#A5E89E', e: '#FFF3B0' },
   { n: 'Honey Lemon',     c: '#FFD97D', e: '#FFCBA4' },
-  { n: 'Cotton Candy',    c: '#FFB8E0', e: '#A9D8FF' }
+  { n: 'Cotton Candy',    c: '#FFB8E0', e: '#A9D8FF' },
+  { n: 'Ocean Breeze',    c: '#7CE8FF', e: '#B8F2D0' }
 ];
 
 window.PRESETS = PRESETS;
