@@ -170,6 +170,7 @@
   canvas.addEventListener('pointerup', releasePointer);
   canvas.addEventListener('pointercancel', releasePointer);
   canvas.addEventListener('pointerleave', () => { hover = null; });
+  canvas.addEventListener('touchstart', () => {}, { passive: true });
   canvas.addEventListener('touchmove', (e) => e.preventDefault(), { passive: false });
   canvas.addEventListener('dblclick', (e) => {
     updateRayFromPointer(e);
