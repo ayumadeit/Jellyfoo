@@ -15,4 +15,4 @@ const PRESETS = [
   { n: 'Ocean Breeze',    c: '#7CE8FF', e: '#B8F2D0' }
 ];
 
-window.PRESETS = PRESETS;
+window.PRESETS = Object.freeze(PRESETS);
