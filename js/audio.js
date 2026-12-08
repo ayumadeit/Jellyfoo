@@ -100,6 +100,7 @@
   window.JellyAudio = {
     toggle: toggleSound,
     chirp: playSquishChirp,
-    isEnabled: () => soundOn
+    isEnabled: () => soundOn,
+    getLastSoundTime: () => lastSoundTime
   };
 })();
