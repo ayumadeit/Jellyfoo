@@ -303,6 +303,7 @@
   window.JellyApp = {
     onSquish: bumpSquishCount,
     triggerHaptic: triggerHaptic,
-    getSquishCount: () => squishes
+    getSquishCount: () => squishes,
+    selectPreset: selectPreset
   };
 })();
