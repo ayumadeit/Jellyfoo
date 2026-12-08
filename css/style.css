@@ -483,6 +483,7 @@ dialog ul {
 
 dialog .pill.solid {
   margin-top: 8px;
+  cursor: pointer;
 }
 
 kbd {
