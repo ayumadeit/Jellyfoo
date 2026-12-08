@@ -193,6 +193,9 @@
       if (window.JellyPhysics && window.JellyPhysics.resetPhysics) {
         window.JellyPhysics.resetPhysics();
       }
+      if (window.JellyAudio && window.JellyAudio.chirp) {
+        window.JellyAudio.chirp(0.75);
+      }
     });
   }
 
