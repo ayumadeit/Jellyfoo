@@ -403,6 +403,10 @@ canvas.drag {
   transform: scale(1.15);
 }
 
+.sw button:active {
+  transform: scale(0.95);
+}
+
 .sw button.on {
   transform: scale(1.22);
   outline: 3px solid var(--plum);
