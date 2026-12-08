@@ -1,0 +1,7 @@
+# Security Policy
+
+## Reporting a Vulnerability
+
+**jellyfoo** is a 100% client-side static web application with no backend or user data collection.
+
+If you discover any security issue (such as a dependency or CSP concern), please open an issue on the [GitHub repository](https://github.com/ayumadeit/Jellyfoo/issues) with clear reproduction steps.
