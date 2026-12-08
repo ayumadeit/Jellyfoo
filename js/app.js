@@ -20,7 +20,8 @@
     100: '🎉 100 squishes! pure squish zen',
     250: '💖 250 squishes! unstoppable wobble',
     500: '👑 500 squishes! jelly royalty',
-    1000: '🌌 1,000 squishes! cosmic squish'
+    1000: '🌌 1,000 squishes! cosmic squish',
+    5000: '🏆 5,000 squishes! legendary jelly'
   };
   let toastTimer = null;
 
