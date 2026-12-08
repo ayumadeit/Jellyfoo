@@ -277,6 +277,12 @@
       const delta = e.code === 'ArrowRight' ? 1 : -1;
       const nextIdx = (currentIdx + delta + swButtons.length) % swButtons.length;
       swButtons[nextIdx].click();
+    } else if (e.code === 'Home' || e.code === 'End') {
+      const swButtons = document.querySelectorAll('#sw button');
+      if (!swButtons.length) return;
+      e.preventDefault();
+      const targetBtn = e.code === 'Home' ? swButtons[0] : swButtons[swButtons.length - 1];
+      targetBtn.click();
     } else if (e.code === 'Escape' && document.activeElement instanceof HTMLElement) {
       document.activeElement.blur();
     }
