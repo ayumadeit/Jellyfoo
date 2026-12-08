@@ -2,6 +2,13 @@
 
 All notable changes to **jellyfoo** are documented in this file.
 
+## [1.4.0] - 2026-12-08
+- Added Cotton Candy and Ocean Breeze jelly flavors (11 total)
+- Added `Home` / `End` and `Enter` keyboard shortcuts
+- Added 5,000 and 10,000 squish milestone celebrations
+- Persisted audio mute state in `localStorage`
+- Clamped maximum vertex displacement and added double-click bounce
+
 ## [1.3.1] - 2026-12-08
 - Made play zone keyboard-focusable with `tabindex="0"`
 - Added soft lower-pitched chime on jelly reset
