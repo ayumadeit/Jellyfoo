@@ -312,6 +312,10 @@
     resetPhysics,
     setPreset,
     isDragging: () => Boolean(drag),
-    getVertexCount: () => N
+    getVertexCount: () => N,
+    getPresetColors: () => ({
+      color: '#' + targetColor.getHexString(),
+      rim: '#' + targetRim.getHexString()
+    })
   };
 })();
