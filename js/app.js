@@ -304,6 +304,7 @@
     onSquish: bumpSquishCount,
     triggerHaptic: triggerHaptic,
     getSquishCount: () => squishes,
-    selectPreset: selectPreset
+    selectPreset: selectPreset,
+    getFlavorCount: () => (window.PRESETS ? window.PRESETS.length : 0)
   };
 })();
