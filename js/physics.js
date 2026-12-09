@@ -317,6 +317,7 @@
     getSpringConstant: () => K,
     getDamping: () => C,
     isLoopRunning: () => isLoopActive,
+    pauseLoop: () => { isLoopActive = false; },
     getPresetColors: () => ({
       color: '#' + targetColor.getHexString(),
       rim: '#' + targetRim.getHexString()
