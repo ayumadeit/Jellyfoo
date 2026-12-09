@@ -140,6 +140,12 @@ See [SECURITY.md](SECURITY.md) for reporting guidelines.
 
 ---
 
+## 📝 Changelog
+
+See [CHANGELOG.md](CHANGELOG.md) for full release history.
+
+---
+
 ## 📄 License
 
 MIT © [jellyfoo](https://github.com/ayumadeit)
