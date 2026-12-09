@@ -21,6 +21,7 @@
   }
 
   function playSquishChirp(pitchScale = 1) {
+    const safeScale = Math.max(0.4, Math.min(2.0, Number(pitchScale) || 1));
     if (!soundOn) return;
     initAudioContext();
     if (!audioCtx) return;
