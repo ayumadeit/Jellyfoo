@@ -548,3 +548,7 @@ kbd {
 button, a {
   -webkit-tap-highlight-color: transparent;
 }
+
+.logo:hover i {
+  transform: scale(1.12) rotate(-6deg);
+}
