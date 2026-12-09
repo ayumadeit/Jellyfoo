@@ -31,6 +31,10 @@
   - 🌅 Coral Sunset
   - 🍧 Berry Sorbet
   - 🍨 Pistachio Cream
+  - 🌸 Rose Quartz
+  - ☁️ Sky Pop
+  - 🥭 Mango Tango
+  - 🔮 Midnight Plum
 - **📳 Haptic & Milestone Feedback**: Mobile vibration feedback and celebratory toast banners at squish milestones (`10`, `25`, `50`, `100`, `250`, `500`, `1,000`).
 - **💾 Session Persistence & Offline PWA**: Saves your squish count and favorite jelly flavor in `localStorage`, and caches assets via Service Worker for offline play.
 - **♿ Accessibility First**: Keyboard navigation, focus-visible indicators, ARIA live regions, and `prefers-reduced-motion` support.
