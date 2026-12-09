@@ -2,6 +2,12 @@
 
 All notable changes to **jellyfoo** are documented in this file.
 
+## [1.5.0] - 2026-12-09
+- Added 8 new pastel flavors (19 total)
+- Added `C` shortcut for random flavor selection
+- Added forced-colors and print CSS support
+- Exposed physics & audio inspection helpers
+
 ## [1.4.0] - 2026-12-08
 - Added Cotton Candy and Ocean Breeze jelly flavors (11 total)
 - Added `Home` / `End` and `Enter` keyboard shortcuts
