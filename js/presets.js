@@ -23,6 +23,8 @@ const PRESETS = [
   { n: 'Pistachio Cream', c: '#B5EAD7', e: '#FFF9F2' }
 ,
   { n: 'Rose Quartz', c: '#F7CAC9', e: '#C8B6FF' }
+,
+  { n: 'Sky Pop', c: '#89CFF0', e: '#B8F2D0' }
 ];
 
 window.PRESETS = Object.freeze(PRESETS);
