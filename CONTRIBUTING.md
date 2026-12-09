@@ -17,3 +17,7 @@ python -m http.server 8080
 - Keep runtime dependencies at zero (vanilla HTML/CSS/JS + Three.js CDN).
 - Test JavaScript changes with `npm test` (runs `node -c` on all JS files).
 - Keep commits small, focused, and formatted with 2-space indentation.
+
+## Pull Requests
+
+Please open a PR against `main` with a clear description of your change.
