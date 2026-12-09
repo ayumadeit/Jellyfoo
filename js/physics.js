@@ -314,6 +314,7 @@
     setPreset,
     isDragging: () => Boolean(drag),
     getVertexCount: () => N,
+    getSpringConstant: () => K,
     getPresetColors: () => ({
       color: '#' + targetColor.getHexString(),
       rim: '#' + targetRim.getHexString()
