@@ -552,3 +552,7 @@ button, a {
 .logo:hover i {
   transform: scale(1.12) rotate(-6deg);
 }
+
+.logo i {
+  transition: transform 0.25s ease;
+}
