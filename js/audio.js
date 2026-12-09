@@ -104,6 +104,7 @@
     chirp: playSquishChirp,
     isEnabled: () => soundOn,
     getLastSoundTime: () => lastSoundTime,
-    isMuted: () => !soundOn
+    isMuted: () => !soundOn,
+    getContextState: () => (audioCtx ? audioCtx.state : 'uninitialized')
   };
 })();
