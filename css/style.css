@@ -564,3 +564,9 @@ button, a {
 .label:hover {
   transform: translateY(-1px);
 }
+
+@media (max-width: 480px) {
+  footer {
+    padding: 28px 12px 24px;
+  }
+}
