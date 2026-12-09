@@ -570,3 +570,10 @@ button, a {
     padding: 28px 12px 24px;
   }
 }
+
+@media (max-width: 480px) {
+  .pill {
+    padding: 6px 10px;
+    font-size: 14px;
+  }
+}
