@@ -584,3 +584,11 @@ button, a {
     border: 2px solid ButtonText;
   }
 }
+
+@media print {
+  nav,
+  .play,
+  .custom {
+    display: none;
+  }
+}
