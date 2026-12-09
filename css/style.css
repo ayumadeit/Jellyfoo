@@ -616,3 +616,8 @@ dialog h3 {
 .custom h2 {
   letter-spacing: -0.3px;
 }
+
+.sw {
+  max-width: 640px;
+  margin: 0 auto;
+}
