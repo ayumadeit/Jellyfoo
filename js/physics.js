@@ -316,6 +316,7 @@
     getVertexCount: () => N,
     getSpringConstant: () => K,
     getDamping: () => C,
+    isLoopRunning: () => isLoopActive,
     getPresetColors: () => ({
       color: '#' + targetColor.getHexString(),
       rim: '#' + targetRim.getHexString()
