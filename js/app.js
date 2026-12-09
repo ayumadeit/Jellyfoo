@@ -23,7 +23,8 @@
     500: '👑 500 squishes! jelly royalty',
     1000: '🌌 1,000 squishes! cosmic squish',
     5000: '🏆 5,000 squishes! legendary jelly',
-    10000: '💎 10,000 squishes! eternal squish'
+    10000: '💎 10,000 squishes! eternal squish',
+    25000: '🌟 25,000 squishes! jelly universe'
   };
   let toastTimer = null;
 
