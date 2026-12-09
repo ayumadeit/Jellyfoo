@@ -39,7 +39,7 @@
     filter.Q.value = 1.2;
 
     // Pleasant randomized springy pitch sweep
-    const baseFreq = (220 + Math.random() * 120) * pitchScale;
+    const baseFreq = (220 + Math.random() * 120) * safeScale;
     osc.frequency.setValueAtTime(baseFreq * 1.6, now);
     osc.frequency.exponentialRampToValueAtTime(baseFreq * 0.6, now + 0.22);
 
