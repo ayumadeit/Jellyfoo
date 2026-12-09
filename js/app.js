@@ -228,7 +228,7 @@
   const BUBBLE_COUNT = 12;
   function spawnBubbles() {
     if (!bubblesContainer) return;
-    for (let i = 0; i < 12; i++) {
+    for (let i = 0; i < BUBBLE_COUNT; i++) {
       const bubble = document.createElement('span');
       const size = 10 + Math.random() * 28;
       const left = Math.random() * 96;
