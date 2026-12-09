@@ -305,6 +305,7 @@
     triggerHaptic: triggerHaptic,
     getSquishCount: () => squishes,
     selectPreset: selectPreset,
-    getFlavorCount: () => (window.PRESETS ? window.PRESETS.length : 0)
+    getFlavorCount: () => (window.PRESETS ? window.PRESETS.length : 0),
+    getCurrentFlavor: () => (labelEl ? labelEl.textContent : '')
   };
 })();
