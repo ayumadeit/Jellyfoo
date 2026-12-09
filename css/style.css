@@ -539,3 +539,8 @@ kbd {
     transition: none;
   }
 }
+
+::selection {
+  background: rgba(255, 143, 184, 0.35);
+  color: var(--plum);
+}
