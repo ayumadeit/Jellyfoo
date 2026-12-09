@@ -1,5 +1,6 @@
 /**
  * jellyfoo — Color Palettes and Jelly Presets
+ * @type {ReadonlyArray<{n: string, c: string, e: string}>}
  */
 const PRESETS = [
   { n: 'Bubblegum Pink',  c: '#FF8FB8', e: '#C8B6FF' },
