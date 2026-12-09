@@ -556,3 +556,7 @@ button, a {
 .logo i {
   transition: transform 0.25s ease;
 }
+
+.label {
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
