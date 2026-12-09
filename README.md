@@ -128,6 +128,12 @@ Connect this repository to Vercel or Netlify. The included `vercel.json` ensures
 
 ---
 
+## 🤝 Contributing
+
+See [CONTRIBUTING.md](CONTRIBUTING.md) for local setup and guidelines.
+
+---
+
 ## 📄 License
 
 MIT © [jellyfoo](https://github.com/ayumadeit)
