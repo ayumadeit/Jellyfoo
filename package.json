@@ -19,5 +19,9 @@
   ],
   "author": "Ayush",
   "homepage": "https://github.com/ayumadeit/Jellyfoo",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/ayumadeit/Jellyfoo.git"
+  },
   "license": "MIT"
 }
