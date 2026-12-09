@@ -306,6 +306,7 @@
     getSquishCount: () => squishes,
     selectPreset: selectPreset,
     getFlavorCount: () => (window.PRESETS ? window.PRESETS.length : 0),
-    getCurrentFlavor: () => (labelEl ? labelEl.textContent : '')
+    getCurrentFlavor: () => (labelEl ? labelEl.textContent : ''),
+    showToast: showToast
   };
 })();
