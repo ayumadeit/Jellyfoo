@@ -266,6 +266,9 @@
     } else if (e.code === 'KeyR') {
       e.preventDefault();
       if (randBtn) randBtn.click();
+    } else if (e.code === 'KeyC' && window.PRESETS && window.PRESETS.length) {
+      e.preventDefault();
+      selectPreset(Math.floor(Math.random() * window.PRESETS.length), true);
     } else if (e.code === 'KeyM') {
       e.preventDefault();
       if (window.JellyAudio && window.JellyAudio.toggle) {
