@@ -577,3 +577,10 @@ button, a {
     font-size: 14px;
   }
 }
+
+@media (forced-colors: active) {
+  .pill.solid,
+  .sw button.on {
+    border: 2px solid ButtonText;
+  }
+}
