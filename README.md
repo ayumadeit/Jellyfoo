@@ -134,6 +134,12 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) for local setup and guidelines.
 
 ---
 
+## 🔒 Security
+
+See [SECURITY.md](SECURITY.md) for reporting guidelines.
+
+---
+
 ## 📄 License
 
 MIT © [jellyfoo](https://github.com/ayumadeit)
