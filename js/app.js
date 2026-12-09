@@ -14,6 +14,7 @@
   const toastEl = $('toast');
 
   const MILESTONES = {
+    5: '✨ 5 squishes! nice start',
     10: '✨ 10 squishes! warming up',
     25: '🌸 25 squishes! soft & steady',
     50: '🫧 50 squishes! jelly master',
