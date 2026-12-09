@@ -596,3 +596,7 @@ button, a {
 nav:hover {
   box-shadow: 0 10px 34px var(--shadow);
 }
+
+footer .ver {
+  transition: background 0.2s ease;
+}
