@@ -14,7 +14,8 @@
     "fidget-toy",
     "soft-body-physics",
     "web-audio",
-    "pwa"
+    "pwa",
+    "interactive"
   ],
   "author": "Ayush",
   "license": "MIT"
