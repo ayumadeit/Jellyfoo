@@ -600,3 +600,7 @@ nav:hover {
 footer .ver {
   transition: background 0.2s ease;
 }
+
+footer .ver:hover {
+  background: #fff;
+}
