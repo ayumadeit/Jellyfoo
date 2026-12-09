@@ -62,6 +62,7 @@ jellyfoo/
 | :--- | :--- |
 | <kbd>Space</kbd> / <kbd>S</kbd> | Direct squish impulse & pop |
 | <kbd>R</kbd> | Trigger randomized bounce impulse |
+| <kbd>C</kbd> | Pick a random jelly flavor |
 | <kbd>M</kbd> | Toggle Web Audio mute / sound on |
 | <kbd>1</kbd> – <kbd>9</kbd> | Switch jelly color flavor instantly |
 | <kbd>←</kbd> / <kbd>→</kbd> | Cycle through jelly flavors |
