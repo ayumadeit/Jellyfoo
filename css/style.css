@@ -608,3 +608,7 @@ footer .ver:hover {
 footer:hover {
   opacity: 0.95;
 }
+
+dialog h3 {
+  letter-spacing: -0.3px;
+}
