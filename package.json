@@ -13,7 +13,8 @@
     "webgl",
     "fidget-toy",
     "soft-body-physics",
-    "web-audio"
+    "web-audio",
+    "pwa"
   ],
   "author": "Ayush",
   "license": "MIT"
