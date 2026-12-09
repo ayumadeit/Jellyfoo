@@ -604,3 +604,7 @@ footer .ver {
 footer .ver:hover {
   background: #fff;
 }
+
+footer:hover {
+  opacity: 0.95;
+}
