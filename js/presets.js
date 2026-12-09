@@ -25,6 +25,8 @@ const PRESETS = [
   { n: 'Rose Quartz', c: '#F7CAC9', e: '#C8B6FF' }
 ,
   { n: 'Sky Pop', c: '#89CFF0', e: '#B8F2D0' }
+,
+  { n: 'Mango Tango', c: '#FFBE76', e: '#FF8FB8' }
 ];
 
 window.PRESETS = Object.freeze(PRESETS);
