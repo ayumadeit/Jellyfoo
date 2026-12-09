@@ -15,7 +15,7 @@
   - **Tap / Click**: Immediate reactive bounce and poke impulse.
   - **Press & Drag**: Stretch the jelly along a 3D raycast plane, with an elastic snap-back upon release.
 - **🔊 Generative Sound Synthesizer**: Procedural chirpy squish audio generated in real time using the Web Audio API (sine oscillator + lowpass filter + pitch/gain envelope)—no external sound files required.
-- **🎨 11 Flavor Themes**:
+- **🎨 19 Flavor Themes**:
   - 🍬 Bubblegum Pink
   - 🫐 Blueberry Dream
   - 🍇 Grape Soda
