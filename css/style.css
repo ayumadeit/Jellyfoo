@@ -592,3 +592,7 @@ button, a {
     display: none;
   }
 }
+
+nav:hover {
+  box-shadow: 0 10px 34px var(--shadow);
+}
