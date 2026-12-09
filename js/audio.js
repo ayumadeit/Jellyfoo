@@ -103,6 +103,7 @@
     toggle: toggleSound,
     chirp: playSquishChirp,
     isEnabled: () => soundOn,
-    getLastSoundTime: () => lastSoundTime
+    getLastSoundTime: () => lastSoundTime,
+    isMuted: () => !soundOn
   };
 })();
