@@ -318,6 +318,7 @@
     getDamping: () => C,
     isLoopRunning: () => isLoopActive,
     pauseLoop: () => { isLoopActive = false; },
+    resumeLoop: () => { if (!isLoopActive) { isLoopActive = true; clock.getDelta(); requestAnimationFrame(renderFrame); } },
     getPresetColors: () => ({
       color: '#' + targetColor.getHexString(),
       rim: '#' + targetRim.getHexString()
