@@ -21,6 +21,8 @@ const PRESETS = [
   { n: 'Berry Sorbet', c: '#E87EA1', e: '#C8B6FF' }
 ,
   { n: 'Pistachio Cream', c: '#B5EAD7', e: '#FFF9F2' }
+,
+  { n: 'Rose Quartz', c: '#F7CAC9', e: '#C8B6FF' }
 ];
 
 window.PRESETS = Object.freeze(PRESETS);
