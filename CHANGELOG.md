@@ -2,6 +2,12 @@
 
 All notable changes to **jellyfoo** are documented in this file.
 
+## [1.6.0] - 2026-12-10
+- Added 12 new pastel flavors (31 total)
+- Added `masterVolume` and audio inspection helpers
+- Added physics & app state inspection helpers
+- Improved mobile responsive spacing and forced-colors accessibility
+
 ## [1.5.0] - 2026-12-09
 - Added 8 new pastel flavors (19 total)
 - Added `C` shortcut for random flavor selection
