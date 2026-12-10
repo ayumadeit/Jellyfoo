@@ -319,6 +319,7 @@
     getVersion: () => '1.6.0',
     isReducedMotion: () => window.matchMedia('(prefers-reduced-motion: reduce)').matches,
     nextFlavor: () => { const btns = document.querySelectorAll('#sw button'); const idx = Array.from(btns).findIndex((b) => b.classList.contains('on')); if (btns.length) selectPreset((idx + 1) % btns.length, true); },
+    prevFlavor: () => { const btns = document.querySelectorAll('#sw button'); const idx = Array.from(btns).findIndex((b) => b.classList.contains('on')); if (btns.length) selectPreset((idx - 1 + btns.length) % btns.length, true); },
     showToast: showToast
   };
 })();
