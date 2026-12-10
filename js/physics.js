@@ -322,6 +322,7 @@
     getSubSteps: () => 2,
     getMaxDragLength: () => 1.3,
     getHoverIntensity: () => hoverLight.intensity,
+    isHovering: () => Boolean(hover),
     getPresetColors: () => ({
       color: '#' + targetColor.getHexString(),
       rim: '#' + targetRim.getHexString()
