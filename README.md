@@ -35,6 +35,7 @@
   - ☁️ Sky Pop
   - 🥭 Mango Tango
   - 🔮 Midnight Plum
+  - ✨ Glacier Ice
   - ✨ Buttercream
   - ✨ Melon Pop
   - ✨ Lilac Cloud
