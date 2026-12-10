@@ -641,3 +641,7 @@ nav {
 h1 {
   text-wrap: balance;
 }
+
+.hero p {
+  text-wrap: pretty;
+}
