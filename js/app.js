@@ -317,6 +317,7 @@
     getCurrentFlavor: () => (labelEl ? labelEl.textContent : ''),
     getMilestones: () => ({ ...MILESTONES }),
     getVersion: () => '1.6.0',
+    isReducedMotion: () => window.matchMedia('(prefers-reduced-motion: reduce)').matches,
     showToast: showToast
   };
 })();
