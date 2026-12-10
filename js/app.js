@@ -324,6 +324,7 @@
     resetCount: () => { if (resetBtn) resetBtn.click(); },
     randomSquish: () => { if (randBtn) randBtn.click(); },
     getBubbleCount: () => BUBBLE_COUNT,
+    hasSavedSquishes: () => { try { return Boolean(localStorage.getItem('jellyfoo_squishes')); } catch (_) { return false; } },
     showToast: showToast
   };
 })();
