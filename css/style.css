@@ -657,3 +657,7 @@ h1 {
 .counter {
   user-select: none;
 }
+
+.counter b {
+  font-variant-numeric: tabular-nums;
+}
