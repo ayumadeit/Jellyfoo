@@ -46,7 +46,7 @@
 
     // Dynamic gain envelope
     gain.gain.setValueAtTime(0.0001, now);
-    gain.gain.exponentialRampToValueAtTime(0.18, now + 0.02);
+    gain.gain.exponentialRampToValueAtTime(masterVolume, now + 0.02);
     gain.gain.exponentialRampToValueAtTime(0.0001, now + 0.28);
 
     osc.connect(filter);
