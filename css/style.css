@@ -686,3 +686,7 @@ h1 {
 .label {
   user-select: none;
 }
+
+.custom {
+  scroll-margin-top: 80px;
+}
