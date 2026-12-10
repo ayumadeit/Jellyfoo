@@ -728,3 +728,7 @@ dialog li {
     padding: 6px 14px;
   }
 }
+
+body {
+  overscroll-behavior-y: none;
+}
