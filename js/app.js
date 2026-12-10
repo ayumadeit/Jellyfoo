@@ -315,6 +315,7 @@
     selectPreset: selectPreset,
     getFlavorCount: () => (window.PRESETS ? window.PRESETS.length : 0),
     getCurrentFlavor: () => (labelEl ? labelEl.textContent : ''),
+    getMilestones: () => ({ ...MILESTONES }),
     showToast: showToast
   };
 })();
