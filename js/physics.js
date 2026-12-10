@@ -323,6 +323,7 @@
     getMaxDragLength: () => 1.3,
     getHoverIntensity: () => hoverLight.intensity,
     isHovering: () => Boolean(hover),
+    getCameraDistance: () => camera.position.z,
     getPresetColors: () => ({
       color: '#' + targetColor.getHexString(),
       rim: '#' + targetRim.getHexString()
