@@ -323,6 +323,7 @@
     randomFlavor: () => { if (window.PRESETS && window.PRESETS.length) selectPreset(Math.floor(Math.random() * window.PRESETS.length), true); },
     resetCount: () => { if (resetBtn) resetBtn.click(); },
     randomSquish: () => { if (randBtn) randBtn.click(); },
+    getBubbleCount: () => BUBBLE_COUNT,
     showToast: showToast
   };
 })();
