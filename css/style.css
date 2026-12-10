@@ -721,3 +721,10 @@ dialog li {
     gap: 10px;
   }
 }
+
+@media (max-width: 480px) {
+  .toast {
+    font-size: 13px;
+    padding: 6px 14px;
+  }
+}
