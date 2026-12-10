@@ -35,6 +35,7 @@
   - ☁️ Sky Pop
   - 🥭 Mango Tango
   - 🔮 Midnight Plum
+  - ✨ Lilac Cloud
   - ✨ Seafoam Mint
   - ✨ Apricot Fizz
   - ✨ Periwinkle
