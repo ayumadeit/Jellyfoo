@@ -111,6 +111,7 @@
     getCooldownMs: () => 80,
     getFilterFrequency: () => 900,
     getMinPitch: () => 220,
+    getMaxPitch: () => 340,
     getContextState: () => (audioCtx ? audioCtx.state : 'uninitialized')
   };
 })();
