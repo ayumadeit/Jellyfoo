@@ -621,3 +621,7 @@ dialog h3 {
   max-width: 640px;
   margin: 0 auto;
 }
+
+nav {
+  transition: box-shadow 0.25s ease;
+}
