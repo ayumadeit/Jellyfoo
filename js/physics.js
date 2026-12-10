@@ -319,6 +319,7 @@
     isLoopRunning: () => isLoopActive,
     pauseLoop: () => { isLoopActive = false; },
     resumeLoop: () => { if (!isLoopActive) { isLoopActive = true; clock.getDelta(); requestAnimationFrame(renderFrame); } },
+    getSubSteps: () => 2,
     getPresetColors: () => ({
       color: '#' + targetColor.getHexString(),
       rim: '#' + targetRim.getHexString()
