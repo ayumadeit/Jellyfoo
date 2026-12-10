@@ -5,6 +5,7 @@
   let soundOn = false;
   let audioCtx = null;
   let lastSoundTime = 0;
+  let masterVolume = 0.18;
 
   const soundBtn = document.getElementById('snd');
 
