@@ -698,3 +698,7 @@ dialog p {
 dialog li::marker {
   color: var(--pink);
 }
+
+dialog li {
+  margin-bottom: 4px;
+}
