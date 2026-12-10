@@ -324,6 +324,7 @@
     getHoverIntensity: () => hoverLight.intensity,
     isHovering: () => Boolean(hover),
     getCameraDistance: () => camera.position.z,
+    getPixelRatio: () => renderer.getPixelRatio(),
     getPresetColors: () => ({
       color: '#' + targetColor.getHexString(),
       rim: '#' + targetRim.getHexString()
