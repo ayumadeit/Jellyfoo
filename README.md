@@ -36,6 +36,10 @@
   - 🥭 Mango Tango
   - 🔮 Midnight Plum
   - ✨ Glacier Ice
+  - 🍊 Tangerine
+  - 🌸 Orchid Glow
+  - 🍈 Honeydew
+  - 🌟 Starlight
   - ✨ Buttercream
   - ✨ Melon Pop
   - ✨ Lilac Cloud
