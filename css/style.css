@@ -708,3 +708,10 @@ dialog li {
     gap: 6px;
   }
 }
+
+@media (max-width: 480px) {
+  .sw button {
+    width: 42px;
+    height: 42px;
+  }
+}
