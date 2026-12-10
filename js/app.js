@@ -316,6 +316,7 @@
     getFlavorCount: () => (window.PRESETS ? window.PRESETS.length : 0),
     getCurrentFlavor: () => (labelEl ? labelEl.textContent : ''),
     getMilestones: () => ({ ...MILESTONES }),
+    getVersion: () => '1.6.0',
     showToast: showToast
   };
 })();
