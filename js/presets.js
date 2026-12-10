@@ -42,6 +42,8 @@ const PRESETS = [
   { n: 'Lilac Cloud', c: '#E0BBE4', e: '#FEC8D8' }
 ,
   { n: 'Melon Pop', c: '#FF9AA2', e: '#B5EAD7' }
+,
+  { n: 'Buttercream', c: '#FFF1A8', e: '#FFC4DD' }
 ];
 
 window.PRESETS = Object.freeze(PRESETS);
