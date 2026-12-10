@@ -702,3 +702,9 @@ dialog li::marker {
 dialog li {
   margin-bottom: 4px;
 }
+
+@media (max-width: 480px) {
+  .tools {
+    gap: 6px;
+  }
+}
