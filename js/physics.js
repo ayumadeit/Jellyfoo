@@ -326,6 +326,7 @@
     getCameraDistance: () => camera.position.z,
     getPixelRatio: () => renderer.getPixelRatio(),
     getMeshOpacity: () => mat.opacity,
+    getMeshRoughness: () => mat.roughness,
     getPresetColors: () => ({
       color: '#' + targetColor.getHexString(),
       rim: '#' + targetRim.getHexString()
