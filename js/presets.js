@@ -52,6 +52,8 @@ const PRESETS = [
   { n: 'Orchid Glow', c: '#DA70D6', e: '#C8B6FF' }
 ,
   { n: 'Honeydew', c: '#C1F0C1', e: '#FFF9F2' }
+,
+  { n: 'Starlight', c: '#9BB1FF', e: '#FF8FB8' }
 ];
 
 window.PRESETS = Object.freeze(PRESETS);
