@@ -625,3 +625,7 @@ dialog h3 {
 nav {
   transition: box-shadow 0.25s ease;
 }
+
+.links {
+  letter-spacing: 0.01em;
+}
