@@ -32,6 +32,8 @@ const PRESETS = [
   { n: 'Midnight Plum', c: '#6C5B7B', e: '#C06C84' }
 ,
   { n: 'Cherry Blossom', c: '#FFB7C5', e: '#FFF0F5' }
+,
+  { n: 'Periwinkle', c: '#CCCCFF', e: '#A9D8FF' }
 ];
 
 window.PRESETS = Object.freeze(PRESETS);
