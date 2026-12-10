@@ -715,3 +715,9 @@ dialog li {
     height: 42px;
   }
 }
+
+@media (max-width: 480px) {
+  .sw {
+    gap: 10px;
+  }
+}
