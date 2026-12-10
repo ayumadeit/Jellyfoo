@@ -690,3 +690,7 @@ h1 {
 .custom {
   scroll-margin-top: 80px;
 }
+
+dialog p {
+  max-width: 36ch;
+}
