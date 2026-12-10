@@ -694,3 +694,7 @@ h1 {
 dialog p {
   max-width: 36ch;
 }
+
+dialog li::marker {
+  color: var(--pink);
+}
