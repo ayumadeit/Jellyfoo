@@ -320,6 +320,7 @@
     isReducedMotion: () => window.matchMedia('(prefers-reduced-motion: reduce)').matches,
     nextFlavor: () => { const btns = document.querySelectorAll('#sw button'); const idx = Array.from(btns).findIndex((b) => b.classList.contains('on')); if (btns.length) selectPreset((idx + 1) % btns.length, true); },
     prevFlavor: () => { const btns = document.querySelectorAll('#sw button'); const idx = Array.from(btns).findIndex((b) => b.classList.contains('on')); if (btns.length) selectPreset((idx - 1 + btns.length) % btns.length, true); },
+    randomFlavor: () => { if (window.PRESETS && window.PRESETS.length) selectPreset(Math.floor(Math.random() * window.PRESETS.length), true); },
     showToast: showToast
   };
 })();
