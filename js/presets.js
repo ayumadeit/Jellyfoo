@@ -48,6 +48,8 @@ const PRESETS = [
   { n: 'Glacier Ice', c: '#B0E0E6', e: '#E0FFFF' }
 ,
   { n: 'Tangerine', c: '#FFA07A', e: '#FFD97D' }
+,
+  { n: 'Orchid Glow', c: '#DA70D6', e: '#C8B6FF' }
 ];
 
 window.PRESETS = Object.freeze(PRESETS);
