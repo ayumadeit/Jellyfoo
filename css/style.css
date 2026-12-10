@@ -629,3 +629,7 @@ nav {
 .links {
   letter-spacing: 0.01em;
 }
+
+.logo {
+  transition: transform 0.2s ease;
+}
