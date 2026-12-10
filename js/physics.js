@@ -320,6 +320,7 @@
     pauseLoop: () => { isLoopActive = false; },
     resumeLoop: () => { if (!isLoopActive) { isLoopActive = true; clock.getDelta(); requestAnimationFrame(renderFrame); } },
     getSubSteps: () => 2,
+    getMaxDragLength: () => 1.3,
     getPresetColors: () => ({
       color: '#' + targetColor.getHexString(),
       rim: '#' + targetRim.getHexString()
