@@ -678,3 +678,7 @@ h1 {
 .sw button[aria-checked="true"] {
   transform: scale(1.22);
 }
+
+.label {
+  letter-spacing: 0.01em;
+}
