@@ -8,3 +8,7 @@ Be kind, welcoming, and respectful to everyone contributing to **jellyfoo**.
 ## Enforcement
 
 Maintainers may remove comments or contributions that violate this Code of Conduct.
+
+## Attribution
+
+Adapted from the Contributor Covenant.
