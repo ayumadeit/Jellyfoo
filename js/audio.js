@@ -109,6 +109,7 @@
     setVolume: (v) => { masterVolume = Math.max(0.01, Math.min(0.5, Number(v) || 0.18)); },
     getVolume: () => masterVolume,
     getCooldownMs: () => 80,
+    getFilterFrequency: () => 900,
     getContextState: () => (audioCtx ? audioCtx.state : 'uninitialized')
   };
 })();
