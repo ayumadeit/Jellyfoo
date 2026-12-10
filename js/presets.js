@@ -36,6 +36,8 @@ const PRESETS = [
   { n: 'Periwinkle', c: '#CCCCFF', e: '#A9D8FF' }
 ,
   { n: 'Apricot Fizz', c: '#FFAD87', e: '#FFF3B0' }
+,
+  { n: 'Seafoam Mint', c: '#98FB98', e: '#A9D8FF' }
 ];
 
 window.PRESETS = Object.freeze(PRESETS);
