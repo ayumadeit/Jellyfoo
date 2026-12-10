@@ -661,3 +661,8 @@ h1 {
 .counter b {
   font-variant-numeric: tabular-nums;
 }
+
+.counter {
+  min-width: 110px;
+  justify-content: center;
+}
