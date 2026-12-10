@@ -325,6 +325,7 @@
     isHovering: () => Boolean(hover),
     getCameraDistance: () => camera.position.z,
     getPixelRatio: () => renderer.getPixelRatio(),
+    getMeshOpacity: () => mat.opacity,
     getPresetColors: () => ({
       color: '#' + targetColor.getHexString(),
       rim: '#' + targetRim.getHexString()
