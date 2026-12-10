@@ -637,3 +637,7 @@ nav {
 .logo:hover {
   transform: scale(1.02);
 }
+
+h1 {
+  text-wrap: balance;
+}
