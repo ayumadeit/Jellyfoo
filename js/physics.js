@@ -327,6 +327,7 @@
     getPixelRatio: () => renderer.getPixelRatio(),
     getMeshOpacity: () => mat.opacity,
     getMeshRoughness: () => mat.roughness,
+    getMeshClearcoat: () => mat.clearcoat,
     getPresetColors: () => ({
       color: '#' + targetColor.getHexString(),
       rim: '#' + targetRim.getHexString()
