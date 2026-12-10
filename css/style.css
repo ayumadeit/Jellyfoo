@@ -653,3 +653,7 @@ h1 {
 .hint {
   user-select: none;
 }
+
+.counter {
+  user-select: none;
+}
