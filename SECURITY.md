@@ -10,4 +10,5 @@ If you discover any security issue (such as a dependency or CSP concern), please
 
 | Version | Supported |
 | :--- | :--- |
-| 1.x | Yes |
+| 1.6.x | Yes |
+| < 1.6 | No |
