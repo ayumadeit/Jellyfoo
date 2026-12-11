@@ -333,6 +333,7 @@
     hideToast: () => { if (toastEl) toastEl.classList.remove('show'); },
     openAbout: () => { const d = $('about'); if (d && d.showModal) d.showModal(); },
     openHowToPlay: () => { const d = $('how'); if (d && d.showModal) d.showModal(); },
+    closeDialogs: () => { document.querySelectorAll('dialog[open]').forEach((d) => d.close()); },
     showToast: showToast
   };
 })();
