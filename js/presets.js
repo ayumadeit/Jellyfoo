@@ -70,6 +70,8 @@ const PRESETS = [
   { n: 'Lemonade', c: '#FFF59D', e: '#FFE082' }
 ,
   { n: 'Frostbite', c: '#A8DADC', e: '#F1FAEE' }
+,
+  { n: 'Papaya', c: '#FF9F68', e: '#FFD166' }
 ];
 
 window.PRESETS = Object.freeze(PRESETS);
