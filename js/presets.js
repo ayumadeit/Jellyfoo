@@ -60,6 +60,8 @@ const PRESETS = [
   { n: 'Blue Lagoon', c: '#72DDF7', e: '#B388EB' }
 ,
   { n: 'Cantaloupe', c: '#FFC09F', e: '#FFEE93' }
+,
+  { n: 'Spearmint', c: '#A0E7E5', e: '#B4F8C8' }
 ];
 
 window.PRESETS = Object.freeze(PRESETS);
