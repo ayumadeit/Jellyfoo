@@ -829,3 +829,7 @@ dialog ul {
 kbd {
   transition: transform 0.15s ease;
 }
+
+kbd:hover {
+  transform: translateY(-1px);
+}
