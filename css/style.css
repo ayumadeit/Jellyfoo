@@ -776,3 +776,7 @@ h1 {
 .pill.solid:hover {
   transform: translateY(-2px);
 }
+
+.pill.solid:active {
+  transform: scale(0.95);
+}
