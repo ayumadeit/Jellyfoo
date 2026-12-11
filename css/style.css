@@ -760,3 +760,7 @@ h1 {
 .hint {
   letter-spacing: 0.01em;
 }
+
+.counter {
+  transition: border-color 0.2s ease;
+}
