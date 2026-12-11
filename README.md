@@ -40,6 +40,7 @@
   - 🌸 Orchid Glow
   - 🍈 Honeydew
   - 🌟 Starlight
+  - 🫧 Lychee Pearl
   - ✨ Buttercream
   - ✨ Melon Pop
   - ✨ Lilac Cloud
