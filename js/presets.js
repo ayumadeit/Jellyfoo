@@ -58,6 +58,8 @@ const PRESETS = [
   { n: 'Lychee Pearl', c: '#FFD1DC', e: '#FFF5F7' }
 ,
   { n: 'Blue Lagoon', c: '#72DDF7', e: '#B388EB' }
+,
+  { n: 'Cantaloupe', c: '#FFC09F', e: '#FFEE93' }
 ];
 
 window.PRESETS = Object.freeze(PRESETS);
