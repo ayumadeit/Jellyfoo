@@ -27,6 +27,7 @@
     25000: '🌟 25,000 squishes! jelly universe',
     50000: '🚀 50,000 squishes! galactic wobble',
     100000: '🦄 100,000 squishes! mythic jelly',
+    500000: '💫 500,000 squishes! nebula squish',,
     250000: '🌠 250,000 squishes! astral jelly',
   };
   let toastTimer = null;
