@@ -340,6 +340,7 @@
     getKeyLightIntensity: () => 0.9,
     getRimLightIntensity: () => 0.8,
     getCameraFov: () => camera.fov,
+    getAspectRatio: () => camera.aspect,
     getPresetColors: () => ({
       color: '#' + targetColor.getHexString(),
       rim: '#' + targetRim.getHexString()
