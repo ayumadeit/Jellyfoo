@@ -800,3 +800,8 @@ h1 {
 .toast {
   transition: opacity 0.25s ease, transform 0.3s cubic-bezier(0.2, 1.6, 0.4, 1), border-color 0.2s ease;
 }
+
+.toast {
+  max-width: calc(100% - 32px);
+  text-align: center;
+}
