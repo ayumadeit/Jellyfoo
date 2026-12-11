@@ -817,3 +817,7 @@ dialog {
 dialog h3 {
   color: var(--plum);
 }
+
+dialog ul {
+  line-height: 1.6;
+}
