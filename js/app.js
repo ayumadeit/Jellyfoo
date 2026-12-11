@@ -336,6 +336,7 @@
     closeDialogs: () => { document.querySelectorAll('dialog[open]').forEach((d) => d.close()); },
     getToastDurationMs: () => 2400,
     getDefaultTitle: () => 'jellyfoo — squish your stress away.',
+    getPresetList: () => (window.PRESETS ? [...window.PRESETS] : []),
     showToast: showToast
   };
 })();
