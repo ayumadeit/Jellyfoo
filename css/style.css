@@ -845,3 +845,9 @@ kbd:hover {
     font-size: 22px;
   }
 }
+
+@media (max-height: 620px) {
+  .play {
+    min-height: 320px;
+  }
+}
