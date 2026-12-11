@@ -821,3 +821,7 @@ dialog h3 {
 dialog ul {
   line-height: 1.6;
 }
+
+dialog ul {
+  margin-top: 8px;
+}
