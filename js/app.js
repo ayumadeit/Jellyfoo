@@ -329,6 +329,7 @@
     getBubbleCount: () => BUBBLE_COUNT,
     hasSavedSquishes: () => { try { return Boolean(localStorage.getItem('jellyfoo_squishes')); } catch (_) { return false; } },
     hasSavedPreset: () => { try { return Boolean(localStorage.getItem('jellyfoo_preset')); } catch (_) { return false; } },
+    isToastVisible: () => Boolean(toastEl && toastEl.classList.contains('show')),
     showToast: showToast
   };
 })();
