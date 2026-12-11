@@ -732,3 +732,7 @@ dialog li {
 body {
   overscroll-behavior-y: none;
 }
+
+nav {
+  transition: box-shadow 0.25s ease, border-color 0.25s ease;
+}
