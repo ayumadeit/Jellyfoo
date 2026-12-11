@@ -335,6 +335,7 @@
     openHowToPlay: () => { const d = $('how'); if (d && d.showModal) d.showModal(); },
     closeDialogs: () => { document.querySelectorAll('dialog[open]').forEach((d) => d.close()); },
     getToastDurationMs: () => 2400,
+    getDefaultTitle: () => 'jellyfoo — squish your stress away.',
     showToast: showToast
   };
 })();
