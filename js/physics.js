@@ -332,6 +332,7 @@
     getBreatheAmplitude: () => 0.025,
     getBreatheFrequency: () => 1.3,
     getIdleBobAmplitude: () => 0.09,
+    getIdleBobFrequency: () => 0.9,
     getPresetColors: () => ({
       color: '#' + targetColor.getHexString(),
       rim: '#' + targetRim.getHexString()
