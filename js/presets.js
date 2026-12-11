@@ -74,6 +74,8 @@ const PRESETS = [
   { n: 'Papaya', c: '#FF9F68', e: '#FFD166' }
 ,
   { n: 'Amethyst', c: '#9D4EDD', e: '#E0AAFF' }
+,
+  { n: 'Key Lime', c: '#C7F9CC', e: '#80ED99' }
 ];
 
 window.PRESETS = Object.freeze(PRESETS);
