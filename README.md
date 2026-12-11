@@ -40,6 +40,7 @@
   - 🌸 Orchid Glow
   - 🍈 Honeydew
   - 🌟 Starlight
+  - 🫧 Frostbite
   - 🫧 Lemonade
   - 🫧 Guava Fizz
   - 🫧 Wisteria
