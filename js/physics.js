@@ -329,6 +329,7 @@
     getMeshRoughness: () => mat.roughness,
     getMeshClearcoat: () => mat.clearcoat,
     getElapsedTime: () => clock.elapsedTime,
+    getBreatheAmplitude: () => 0.025,
     getPresetColors: () => ({
       color: '#' + targetColor.getHexString(),
       rim: '#' + targetRim.getHexString()
