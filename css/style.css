@@ -764,3 +764,7 @@ h1 {
 .counter {
   transition: border-color 0.2s ease;
 }
+
+.counter:hover {
+  border-color: rgba(255, 255, 255, 0.85);
+}
