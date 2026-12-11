@@ -62,6 +62,8 @@ const PRESETS = [
   { n: 'Cantaloupe', c: '#FFC09F', e: '#FFEE93' }
 ,
   { n: 'Spearmint', c: '#A0E7E5', e: '#B4F8C8' }
+,
+  { n: 'Wisteria', c: '#C9A0DC', e: '#FBE7C6' }
 ];
 
 window.PRESETS = Object.freeze(PRESETS);
