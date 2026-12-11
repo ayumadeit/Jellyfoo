@@ -10,6 +10,7 @@
   "display": "standalone",
   "display_override": ["standalone", "minimal-ui"],
   "background_color": "#FFF9F2",
+  "prefer_related_applications": false,
   "theme_color": "#FF8FB8",
   "orientation": "portrait-primary",
   "categories": ["entertainment", "games", "lifestyle", "utilities"],
