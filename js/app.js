@@ -332,6 +332,7 @@
     isToastVisible: () => Boolean(toastEl && toastEl.classList.contains('show')),
     hideToast: () => { if (toastEl) toastEl.classList.remove('show'); },
     openAbout: () => { const d = $('about'); if (d && d.showModal) d.showModal(); },
+    openHowToPlay: () => { const d = $('how'); if (d && d.showModal) d.showModal(); },
     showToast: showToast
   };
 })();
