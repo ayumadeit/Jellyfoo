@@ -2,6 +2,12 @@
 
 All notable changes to **jellyfoo** are documented in this file.
 
+## [1.7.0] - 2026-12-12
+- Added 16 new pastel flavors (47 total)
+- Added 250k, 500k, and 1M squish milestones
+- Added dialog/toast/audio/physics inspection helpers
+- Enhanced mobile & forced-colors responsive styling
+
 ## [1.6.0] - 2026-12-10
 - Added 12 new pastel flavors (31 total)
 - Added `masterVolume` and audio inspection helpers
