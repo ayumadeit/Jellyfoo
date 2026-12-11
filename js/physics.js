@@ -338,6 +338,7 @@
     getColorLerpSpeed: () => 0.07,
     getAmbientIntensity: () => 0.75,
     getKeyLightIntensity: () => 0.9,
+    getRimLightIntensity: () => 0.8,
     getPresetColors: () => ({
       color: '#' + targetColor.getHexString(),
       rim: '#' + targetRim.getHexString()
