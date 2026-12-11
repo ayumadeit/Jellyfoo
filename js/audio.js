@@ -115,6 +115,7 @@
     getDefaultVolume: () => 0.18,
     getMinVolume: () => 0.01,
     getMaxVolume: () => 0.5,
+    getChirpDuration: () => 0.3,
     getContextState: () => (audioCtx ? audioCtx.state : 'uninitialized')
   };
 })();
