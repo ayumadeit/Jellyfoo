@@ -121,6 +121,7 @@
     getOscillatorType: () => 'sine',
     getFilterType: () => 'lowpass',
     getFilterQ: () => 1.2,
+    hasAudioContext: () => Boolean(audioCtx),
     getContextState: () => (audioCtx ? audioCtx.state : 'uninitialized')
   };
 })();
