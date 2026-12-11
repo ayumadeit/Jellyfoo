@@ -40,6 +40,7 @@
   - 🌸 Orchid Glow
   - 🍈 Honeydew
   - 🌟 Starlight
+  - 🫧 Spearmint
   - 🫧 Cantaloupe
   - 🫧 Blue Lagoon
   - 🫧 Lychee Pearl
