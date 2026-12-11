@@ -330,6 +330,7 @@
     getMeshClearcoat: () => mat.clearcoat,
     getElapsedTime: () => clock.elapsedTime,
     getBreatheAmplitude: () => 0.025,
+    getBreatheFrequency: () => 1.3,
     getPresetColors: () => ({
       color: '#' + targetColor.getHexString(),
       rim: '#' + targetRim.getHexString()
