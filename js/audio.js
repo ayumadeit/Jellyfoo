@@ -118,6 +118,7 @@
     getChirpDuration: () => 0.3,
     getAttackTime: () => 0.02,
     getReleaseTime: () => 0.28,
+    getOscillatorType: () => 'sine',
     getContextState: () => (audioCtx ? audioCtx.state : 'uninitialized')
   };
 })();
