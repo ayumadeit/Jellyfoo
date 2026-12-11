@@ -114,6 +114,7 @@
     getMaxPitch: () => 340,
     getDefaultVolume: () => 0.18,
     getMinVolume: () => 0.01,
+    getMaxVolume: () => 0.5,
     getContextState: () => (audioCtx ? audioCtx.state : 'uninitialized')
   };
 })();
