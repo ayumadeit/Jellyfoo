@@ -833,3 +833,9 @@ kbd {
 kbd:hover {
   transform: translateY(-1px);
 }
+
+@media (max-width: 480px) {
+  dialog {
+    padding: 20px 22px;
+  }
+}
