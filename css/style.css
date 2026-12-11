@@ -825,3 +825,7 @@ dialog ul {
 dialog ul {
   margin-top: 8px;
 }
+
+kbd {
+  transition: transform 0.15s ease;
+}
