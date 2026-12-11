@@ -772,3 +772,7 @@ h1 {
 .counter b {
   transition: color 0.2s ease;
 }
+
+.pill.solid:hover {
+  transform: translateY(-2px);
+}
