@@ -809,3 +809,7 @@ h1 {
 dialog {
   transition: transform 0.25s ease, opacity 0.25s ease;
 }
+
+dialog {
+  border: 1px solid rgba(255, 255, 255, 0.7);
+}
