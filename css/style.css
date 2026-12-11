@@ -740,3 +740,7 @@ nav {
 nav:hover {
   border-color: rgba(255, 255, 255, 0.85);
 }
+
+.logo {
+  transition: transform 0.2s ease, opacity 0.2s ease;
+}
