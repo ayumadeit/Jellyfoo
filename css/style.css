@@ -851,3 +851,7 @@ kbd:hover {
     min-height: 320px;
   }
 }
+
+button {
+  touch-action: manipulation;
+}
