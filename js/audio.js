@@ -119,6 +119,7 @@
     getAttackTime: () => 0.02,
     getReleaseTime: () => 0.28,
     getOscillatorType: () => 'sine',
+    getFilterType: () => 'lowpass',
     getContextState: () => (audioCtx ? audioCtx.state : 'uninitialized')
   };
 })();
