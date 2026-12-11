@@ -112,6 +112,7 @@
     getFilterFrequency: () => 900,
     getMinPitch: () => 220,
     getMaxPitch: () => 340,
+    getDefaultVolume: () => 0.18,
     getContextState: () => (audioCtx ? audioCtx.state : 'uninitialized')
   };
 })();
