@@ -337,6 +337,7 @@
     getMaxDisplacement: () => 1.4,
     getColorLerpSpeed: () => 0.07,
     getAmbientIntensity: () => 0.75,
+    getKeyLightIntensity: () => 0.9,
     getPresetColors: () => ({
       color: '#' + targetColor.getHexString(),
       rim: '#' + targetRim.getHexString()
