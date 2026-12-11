@@ -780,3 +780,7 @@ h1 {
 .pill.solid:active {
   transform: scale(0.95);
 }
+
+.sw button {
+  transition: transform 0.25s cubic-bezier(0.2, 1.8, 0.4, 1), outline-offset 0.15s ease;
+}
