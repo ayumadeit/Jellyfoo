@@ -116,6 +116,7 @@
     getMinVolume: () => 0.01,
     getMaxVolume: () => 0.5,
     getChirpDuration: () => 0.3,
+    getAttackTime: () => 0.02,
     getContextState: () => (audioCtx ? audioCtx.state : 'uninitialized')
   };
 })();
