@@ -56,6 +56,8 @@ const PRESETS = [
   { n: 'Starlight', c: '#9BB1FF', e: '#FF8FB8' }
 ,
   { n: 'Lychee Pearl', c: '#FFD1DC', e: '#FFF5F7' }
+,
+  { n: 'Blue Lagoon', c: '#72DDF7', e: '#B388EB' }
 ];
 
 window.PRESETS = Object.freeze(PRESETS);
