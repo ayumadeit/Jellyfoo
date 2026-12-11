@@ -331,6 +331,7 @@
     hasSavedPreset: () => { try { return Boolean(localStorage.getItem('jellyfoo_preset')); } catch (_) { return false; } },
     isToastVisible: () => Boolean(toastEl && toastEl.classList.contains('show')),
     hideToast: () => { if (toastEl) toastEl.classList.remove('show'); },
+    openAbout: () => { const d = $('about'); if (d && d.showModal) d.showModal(); },
     showToast: showToast
   };
 })();
