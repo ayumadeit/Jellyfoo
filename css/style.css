@@ -744,3 +744,7 @@ nav:hover {
 .logo {
   transition: transform 0.2s ease, opacity 0.2s ease;
 }
+
+.logo:active {
+  transform: scale(0.97);
+}
