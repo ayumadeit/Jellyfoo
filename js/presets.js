@@ -84,6 +84,8 @@ const PRESETS = [
   { n: 'Permafrost', c: '#CAF0F8', e: '#90E0EF' }
 ,
   { n: 'Nectarine', c: '#FF9770', e: '#FFD670' }
+,
+  { n: 'Twilight', c: '#7400B8', e: '#6930C3' }
 ];
 
 window.PRESETS = Object.freeze(PRESETS);
