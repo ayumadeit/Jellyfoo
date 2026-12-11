@@ -336,6 +336,7 @@
     getIdleRotationAmplitude: () => 0.15,
     getMaxDisplacement: () => 1.4,
     getColorLerpSpeed: () => 0.07,
+    getAmbientIntensity: () => 0.75,
     getPresetColors: () => ({
       color: '#' + targetColor.getHexString(),
       rim: '#' + targetRim.getHexString()
