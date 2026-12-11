@@ -839,3 +839,9 @@ kbd:hover {
     padding: 20px 22px;
   }
 }
+
+@media (max-width: 480px) {
+  .custom h2 {
+    font-size: 22px;
+  }
+}
