@@ -868,3 +868,8 @@ dialog {
   overflow-y: auto;
   max-height: 85vh;
 }
+
+dialog .pill.solid:focus-visible {
+  outline: 3px solid var(--plum);
+  outline-offset: 3px;
+}
