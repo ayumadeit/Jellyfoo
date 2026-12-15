@@ -90,6 +90,8 @@ const PRESETS = [
   { n: 'Rosewater', c: '#F4ACB7', e: '#FFCAD4' }
 ,
   { n: 'Chambray', c: '#A2D2FF', e: '#BDE0FE' }
+,
+  { n: 'Buttercup', c: '#FFE66D', e: '#FFF3B0' }
 ];
 
 window.PRESETS = Object.freeze(PRESETS);
