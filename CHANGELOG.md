@@ -2,6 +2,11 @@
 
 All notable changes to **jellyfoo** are documented in this file.
 
+## [1.7.1] - 2026-12-15
+- Capitalized `Hibiscus` and added 3 new flavors (`Rosewater`, `Chambray`, `Buttercup`)
+- Added dialog overflow scrolling and focus-visible polish
+- Bumped service worker cache to `jellyfoo-v11`
+
 ## [1.7.0] - 2026-12-12
 - Added 16 new pastel flavors (47 total)
 - Added 250k, 500k, and 1M squish milestones
