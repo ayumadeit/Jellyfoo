@@ -79,7 +79,7 @@ const PRESETS = [
 ,
   { n: 'Cloudberry', c: '#FFB5A7', e: '#FCD5CE' }
 ,
-  { n: 'hibiscus', c: '#F28482', e: '#F5CAC3' }
+  { n: 'Hibiscus', c: '#F28482', e: '#F5CAC3' }
 ,
   { n: 'Permafrost', c: '#CAF0F8', e: '#90E0EF' }
 ,
