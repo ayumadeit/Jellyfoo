@@ -873,3 +873,7 @@ dialog .pill.solid:focus-visible {
   outline: 3px solid var(--plum);
   outline-offset: 3px;
 }
+
+h1 {
+  text-shadow: 0 2px 12px rgba(255, 143, 184, 0.15);
+}
