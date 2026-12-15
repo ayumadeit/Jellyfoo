@@ -341,6 +341,7 @@
     getRimLightIntensity: () => 0.8,
     getCameraFov: () => camera.fov,
     getAspectRatio: () => camera.aspect,
+    getGeometryRadius: () => 1,
     getPresetColors: () => ({
       color: '#' + targetColor.getHexString(),
       rim: '#' + targetRim.getHexString()
