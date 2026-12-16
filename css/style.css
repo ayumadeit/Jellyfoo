@@ -889,3 +889,7 @@ h1 {
 .glow {
   pointer-events: none;
 }
+
+dialog {
+  overscroll-behavior: contain;
+}
