@@ -94,6 +94,8 @@ const PRESETS = [
   { n: 'Buttercup', c: '#FFE66D', e: '#FFF3B0' }
 ,
   { n: 'Vanilla Bean', c: '#FFF3E0', e: '#FFC4DD' }
+,
+  { n: 'Plum Sorbet', c: '#9B5DE5', e: '#F15BB5' }
 ];
 
 window.PRESETS = Object.freeze(PRESETS);
