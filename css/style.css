@@ -881,3 +881,7 @@ h1 {
 .sw button {
   will-change: transform;
 }
+
+.pill:hover {
+  opacity: 0.95;
+}
