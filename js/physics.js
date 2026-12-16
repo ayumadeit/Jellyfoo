@@ -342,6 +342,7 @@
     getCameraFov: () => camera.fov,
     getAspectRatio: () => camera.aspect,
     getGeometryRadius: () => 1,
+    getGeometrySegments: () => ({ width: 96, height: 64 }),
     getPresetColors: () => ({
       color: '#' + targetColor.getHexString(),
       rim: '#' + targetRim.getHexString()
