@@ -885,3 +885,7 @@ h1 {
 .pill:hover {
   opacity: 0.95;
 }
+
+.glow {
+  pointer-events: none;
+}
