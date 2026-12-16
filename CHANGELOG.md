@@ -2,6 +2,12 @@
 
 All notable changes to **jellyfoo** are documented in this file.
 
+## [1.7.2] - 2026-12-17
+- Added 3 new pastel flavors (`Vanilla Bean`, `Plum Sorbet`, `Aqua Mint`)
+- Exposed `getGeometrySegments()` in `JellyPhysics`
+- Added `overscroll-behavior: contain` on dialogs
+- Bumped service worker cache to `jellyfoo-v12`
+
 ## [1.7.1] - 2026-12-15
 - Capitalized `Hibiscus` and added 3 new flavors (`Rosewater`, `Chambray`, `Buttercup`)
 - Added dialog overflow scrolling and focus-visible polish
