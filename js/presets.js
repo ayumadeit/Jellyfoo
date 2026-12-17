@@ -132,6 +132,8 @@ const PRESETS = [
   { n: 'Dewdrop', c: '#E0F7FA', e: '#B2EBF2' }
 ,
   { n: 'Marshmallow', c: '#FFF0F5', e: '#FFE4E1' }
+,
+  { n: 'Jade', c: '#A3D9B1', e: '#E0F2E9' }
 ];
 
 window.PRESETS = Object.freeze(PRESETS);
