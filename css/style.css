@@ -1005,3 +1005,9 @@ canvas {
     border-radius: 22px;
   }
 }
+
+@media (max-width: 480px) {
+  nav {
+    width: calc(100% - 16px);
+  }
+}
