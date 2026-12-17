@@ -973,3 +973,7 @@ dialog .pill.solid {
 dialog .pill.solid:hover {
   background: var(--cotton);
 }
+
+footer .ver {
+  font-variant-numeric: tabular-nums;
+}
