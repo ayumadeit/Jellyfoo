@@ -917,3 +917,7 @@ dialog::backdrop {
 .counter:hover {
   transform: translateY(-1px);
 }
+
+.skip-link {
+  transition: left 0.15s ease;
+}
