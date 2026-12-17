@@ -951,3 +951,9 @@ body {
     font-size: 15px;
   }
 }
+
+@media (max-width: 480px) {
+  nav {
+    padding: 6px 10px 6px 14px;
+  }
+}
