@@ -893,3 +893,7 @@ h1 {
 dialog {
   overscroll-behavior: contain;
 }
+
+.play {
+  border-radius: 28px;
+}
