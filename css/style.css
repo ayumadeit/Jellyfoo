@@ -913,3 +913,7 @@ dialog::backdrop {
 .counter {
   transition: border-color 0.2s ease, transform 0.2s ease;
 }
+
+.counter:hover {
+  transform: translateY(-1px);
+}
