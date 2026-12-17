@@ -122,6 +122,8 @@ const PRESETS = [
   { n: 'Berry Cream', c: '#F2B5D4', e: '#EFF7F6' }
 ,
   { n: 'Citrus Burst', c: '#FFE156', e: '#FF9F1C' }
+,
+  { n: 'Mint Breeze', c: '#B8E0D2', e: '#D6EADF' }
 ];
 
 window.PRESETS = Object.freeze(PRESETS);
