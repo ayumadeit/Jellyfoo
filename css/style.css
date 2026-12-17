@@ -969,3 +969,7 @@ body {
 dialog .pill.solid {
   transition: background 0.2s ease, transform 0.2s ease;
 }
+
+dialog .pill.solid:hover {
+  background: var(--cotton);
+}
