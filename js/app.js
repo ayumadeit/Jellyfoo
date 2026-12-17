@@ -342,6 +342,7 @@
     toggleSound: () => { if (window.JellyAudio) window.JellyAudio.toggle(); },
     getMilestoneCount: () => Object.keys(MILESTONES).length,
     hasOpenDialog: () => Boolean(document.querySelector('dialog[open]')),
+    getActivePresetIndex: () => Array.from(document.querySelectorAll('#sw button')).findIndex((b) => b.classList.contains('on')),
     showToast: showToast
   };
 })();
