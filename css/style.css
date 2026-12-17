@@ -999,3 +999,9 @@ canvas {
     font-size: 14px;
   }
 }
+
+@media (max-width: 480px) {
+  dialog {
+    border-radius: 22px;
+  }
+}
