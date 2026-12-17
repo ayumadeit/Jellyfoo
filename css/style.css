@@ -945,3 +945,9 @@ body {
 .sw button:focus-visible {
   outline-offset: 4px;
 }
+
+@media (max-width: 480px) {
+  .hero p {
+    font-size: 15px;
+  }
+}
