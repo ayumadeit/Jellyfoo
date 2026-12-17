@@ -340,6 +340,7 @@
     getStorageKeys: () => ({ squishes: 'jellyfoo_squishes', preset: 'jellyfoo_preset', sound: 'jellyfoo_sound' }),
     isSoundEnabled: () => (window.JellyAudio ? window.JellyAudio.isEnabled() : false),
     toggleSound: () => { if (window.JellyAudio) window.JellyAudio.toggle(); },
+    getMilestoneCount: () => Object.keys(MILESTONES).length,
     showToast: showToast
   };
 })();
