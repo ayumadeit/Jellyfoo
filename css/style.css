@@ -941,3 +941,7 @@ dialog::backdrop {
 body {
   padding-bottom: 12px;
 }
+
+.sw button:focus-visible {
+  outline-offset: 4px;
+}
