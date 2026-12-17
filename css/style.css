@@ -921,3 +921,7 @@ dialog::backdrop {
 .skip-link {
   transition: left 0.15s ease;
 }
+
+.custom {
+  margin-top: 4px;
+}
