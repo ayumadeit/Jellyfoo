@@ -965,3 +965,7 @@ body {
 .counter {
   letter-spacing: 0.01em;
 }
+
+dialog .pill.solid {
+  transition: background 0.2s ease, transform 0.2s ease;
+}
