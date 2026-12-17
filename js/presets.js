@@ -128,6 +128,8 @@ const PRESETS = [
   { n: 'Iris Mist', c: '#C8B6FF', e: '#E7C6FF' }
 ,
   { n: 'Coral Reef', c: '#FF8A80', e: '#FFD180' }
+,
+  { n: 'Dewdrop', c: '#E0F7FA', e: '#B2EBF2' }
 ];
 
 window.PRESETS = Object.freeze(PRESETS);
