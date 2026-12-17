@@ -122,7 +122,7 @@
     getFilterType: () => 'lowpass',
     getFilterQ: () => 1.2,
     hasAudioContext: () => Boolean(audioCtx),
-    getVersion: () => '1.7.2',
+    getVersion: () => '1.8.0',
     getContextState: () => (audioCtx ? audioCtx.state : 'uninitialized')
   };
 })();
