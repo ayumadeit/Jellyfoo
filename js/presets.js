@@ -100,6 +100,8 @@ const PRESETS = [
   { n: 'Aqua Mint', c: '#00F5D4', e: '#00BBF9' }
 ,
   { n: 'Sugar Plum', c: '#DDA0DD', e: '#FFC4DD' }
+,
+  { n: 'Mint Julep', c: '#A8E6CF', e: '#DCEDC1' }
 ];
 
 window.PRESETS = Object.freeze(PRESETS);
