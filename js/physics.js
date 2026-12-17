@@ -343,6 +343,7 @@
     getAspectRatio: () => camera.aspect,
     getGeometryRadius: () => 1,
     getGeometrySegments: () => ({ width: 96, height: 64 }),
+    getPhysicsConfig: () => ({ K, C, subSteps: 2 }),
     getPresetColors: () => ({
       color: '#' + targetColor.getHexString(),
       rim: '#' + targetRim.getHexString()
