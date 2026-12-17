@@ -905,3 +905,7 @@ dialog {
 dialog::backdrop {
   transition: opacity 0.2s ease;
 }
+
+.logo {
+  letter-spacing: -0.02em;
+}
