@@ -2,6 +2,12 @@
 
 All notable changes to **jellyfoo** are documented in this file.
 
+## [1.9.0] - 2026-12-17
+- Added 8 new pastel flavors (68 total)
+- Exposed `getEmissiveIntensity`, `getClearcoatRoughness`, `getSceneChildCount`, `getActivePresetIndex`, `getDialogCount`, and `isCanvasFocused`
+- Added mobile dialog/footer/nav responsive refinements
+- Bumped service worker cache to `jellyfoo-v14`
+
 ## [1.8.0] - 2026-12-17
 - Added 10 new pastel flavors
 - Exposed `getPhysicsConfig`, `getPitchRange`, and `JellyApp` state helpers
