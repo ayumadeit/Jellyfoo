@@ -957,3 +957,7 @@ body {
     padding: 6px 10px 6px 14px;
   }
 }
+
+.toast {
+  will-change: transform, opacity;
+}
