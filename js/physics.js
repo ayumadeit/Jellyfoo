@@ -346,6 +346,7 @@
     getPhysicsConfig: () => ({ K, C, subSteps: 2 }),
     getMeshTransparency: () => mat.transparent,
     getMeshMetalness: () => mat.metalness,
+    getMeshReflectivity: () => mat.reflectivity,
     getPresetColors: () => ({
       color: '#' + targetColor.getHexString(),
       rim: '#' + targetRim.getHexString()
