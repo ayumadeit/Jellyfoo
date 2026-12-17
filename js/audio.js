@@ -122,7 +122,7 @@
     getFilterType: () => 'lowpass',
     getFilterQ: () => 1.2,
     hasAudioContext: () => Boolean(audioCtx),
-    getVersion: () => '1.8.0',
+    getVersion: () => '1.9.0',
     getPitchRange: () => ({ min: 220, max: 340 }),
     getContextState: () => (audioCtx ? audioCtx.state : 'uninitialized')
   };
