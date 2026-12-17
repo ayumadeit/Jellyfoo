@@ -929,3 +929,7 @@ dialog::backdrop {
 .hero p {
   line-height: 1.5;
 }
+
+.hint {
+  font-weight: 500;
+}
