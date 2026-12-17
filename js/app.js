@@ -319,7 +319,7 @@
     getFlavorCount: () => (window.PRESETS ? window.PRESETS.length : 0),
     getCurrentFlavor: () => (labelEl ? labelEl.textContent : ''),
     getMilestones: () => ({ ...MILESTONES }),
-    getVersion: () => '1.8.0',
+    getVersion: () => '1.9.0',
     isReducedMotion: () => window.matchMedia('(prefers-reduced-motion: reduce)').matches,
     nextFlavor: () => { const btns = document.querySelectorAll('#sw button'); const idx = Array.from(btns).findIndex((b) => b.classList.contains('on')); if (btns.length) selectPreset((idx + 1) % btns.length, true); },
     prevFlavor: () => { const btns = document.querySelectorAll('#sw button'); const idx = Array.from(btns).findIndex((b) => b.classList.contains('on')); if (btns.length) selectPreset((idx - 1 + btns.length) % btns.length, true); },
