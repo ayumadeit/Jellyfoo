@@ -909,3 +909,7 @@ dialog::backdrop {
 .logo {
   letter-spacing: -0.02em;
 }
+
+.counter {
+  transition: border-color 0.2s ease, transform 0.2s ease;
+}
