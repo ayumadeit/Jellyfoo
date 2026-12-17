@@ -937,3 +937,7 @@ dialog::backdrop {
 .label {
   border-color: rgba(255, 255, 255, 0.8);
 }
+
+body {
+  padding-bottom: 12px;
+}
