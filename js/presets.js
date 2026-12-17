@@ -118,6 +118,8 @@ const PRESETS = [
   { n: 'Lavender Haze', c: '#BDB2FF', e: '#FFC6FF' }
 ,
   { n: 'Apricot Cream', c: '#FFD6A5', e: '#FDFFB6' }
+,
+  { n: 'Berry Cream', c: '#F2B5D4', e: '#EFF7F6' }
 ];
 
 window.PRESETS = Object.freeze(PRESETS);
