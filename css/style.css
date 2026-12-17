@@ -925,3 +925,7 @@ dialog::backdrop {
 .custom {
   margin-top: 4px;
 }
+
+.hero p {
+  line-height: 1.5;
+}
