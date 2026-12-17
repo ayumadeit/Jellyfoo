@@ -897,3 +897,7 @@ dialog {
 .play {
   border-radius: 28px;
 }
+
+dialog {
+  box-shadow: 0 24px 64px rgba(69, 52, 79, 0.28);
+}
