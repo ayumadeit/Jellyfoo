@@ -40,6 +40,9 @@
   - 🌸 Orchid Glow
   - 🍈 Honeydew
   - 🌟 Starlight
+  - 🍦 Vanilla Bean
+  - 🍇 Plum Sorbet
+  - 🧊 Aqua Mint
   - 🫧 Frostbite
   - 🫧 Lemonade
   - 🫧 Guava Fizz
