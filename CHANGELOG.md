@@ -2,6 +2,12 @@
 
 All notable changes to **jellyfoo** are documented in this file.
 
+## [1.8.0] - 2026-12-17
+- Added 10 new pastel flavors
+- Exposed `getPhysicsConfig`, `getPitchRange`, and `JellyApp` state helpers
+- Added mobile nav/hero responsive refinements
+- Bumped service worker cache to `jellyfoo-v13`
+
 ## [1.7.2] - 2026-12-17
 - Added 3 new pastel flavors (`Vanilla Bean`, `Plum Sorbet`, `Aqua Mint`)
 - Exposed `getGeometrySegments()` in `JellyPhysics`
