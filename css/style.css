@@ -989,3 +989,7 @@ footer .ver {
 canvas {
   transition: opacity 0.2s ease;
 }
+
+.label {
+  margin-bottom: 4px;
+}
