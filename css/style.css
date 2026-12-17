@@ -961,3 +961,7 @@ body {
 .toast {
   will-change: transform, opacity;
 }
+
+.counter {
+  letter-spacing: 0.01em;
+}
