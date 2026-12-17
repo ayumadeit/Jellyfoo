@@ -347,6 +347,7 @@
     getMeshTransparency: () => mat.transparent,
     getMeshMetalness: () => mat.metalness,
     getMeshReflectivity: () => mat.reflectivity,
+    getEmissiveIntensity: () => mat.emissiveIntensity,
     getPresetColors: () => ({
       color: '#' + targetColor.getHexString(),
       rim: '#' + targetRim.getHexString()
