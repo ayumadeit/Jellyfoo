@@ -349,6 +349,7 @@
     getMeshReflectivity: () => mat.reflectivity,
     getEmissiveIntensity: () => mat.emissiveIntensity,
     getClearcoatRoughness: () => mat.clearcoatRoughness,
+    getSceneChildCount: () => scene.children.length,
     getPresetColors: () => ({
       color: '#' + targetColor.getHexString(),
       rim: '#' + targetRim.getHexString()
