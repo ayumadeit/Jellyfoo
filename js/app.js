@@ -337,6 +337,7 @@
     getToastDurationMs: () => 2400,
     getDefaultTitle: () => 'jellyfoo — squish your stress away.',
     getPresetList: () => (window.PRESETS ? [...window.PRESETS] : []),
+    getStorageKeys: () => ({ squishes: 'jellyfoo_squishes', preset: 'jellyfoo_preset', sound: 'jellyfoo_sound' }),
     showToast: showToast
   };
 })();
