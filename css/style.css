@@ -985,3 +985,7 @@ footer .ver {
 .bubbles span {
   border-radius: 50%;
 }
+
+canvas {
+  transition: opacity 0.2s ease;
+}
