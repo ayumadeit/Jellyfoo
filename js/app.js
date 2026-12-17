@@ -341,6 +341,7 @@
     isSoundEnabled: () => (window.JellyAudio ? window.JellyAudio.isEnabled() : false),
     toggleSound: () => { if (window.JellyAudio) window.JellyAudio.toggle(); },
     getMilestoneCount: () => Object.keys(MILESTONES).length,
+    hasOpenDialog: () => Boolean(document.querySelector('dialog[open]')),
     showToast: showToast
   };
 })();
