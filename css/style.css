@@ -977,3 +977,7 @@ dialog .pill.solid:hover {
 footer .ver {
   font-variant-numeric: tabular-nums;
 }
+
+footer .ver {
+  border: 1px solid rgba(255, 255, 255, 0.7);
+}
