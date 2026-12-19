@@ -136,6 +136,8 @@ const PRESETS = [
   { n: 'Jade', c: '#A3D9B1', e: '#E0F2E9' }
 ,
   { n: 'Cotton Blossom', c: '#FFD6E0', e: '#FFACC7' }
+,
+  { n: 'Blueberry Milk', c: '#B8C0FF', e: '#E7C6FF' }
 ];
 
 window.PRESETS = Object.freeze(PRESETS);
