@@ -1035,3 +1035,7 @@ footer .ver {
 kbd:active {
   transform: translateY(1px);
 }
+
+kbd {
+  user-select: none;
+}
