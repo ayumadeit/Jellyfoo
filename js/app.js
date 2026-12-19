@@ -347,6 +347,7 @@
     isCanvasFocused: () => Boolean(document.activeElement && document.activeElement.id === 'play'),
     getFlavorNames: () => (window.PRESETS ? window.PRESETS.map((p) => p.n) : []),
     isServiceWorkerSupported: () => ('serviceWorker' in navigator),
+    isVibrationSupported: () => ('vibrate' in navigator),
     showToast: showToast
   };
 })();
