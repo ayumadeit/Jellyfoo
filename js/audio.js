@@ -124,6 +124,7 @@
     hasAudioContext: () => Boolean(audioCtx),
     getVersion: () => '2.0.0',
     getPitchRange: () => ({ min: 220, max: 340 }),
+    getSampleRate: () => (audioCtx ? audioCtx.sampleRate : 0),
     getContextState: () => (audioCtx ? audioCtx.state : 'uninitialized')
   };
 })();
