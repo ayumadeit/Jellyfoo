@@ -345,6 +345,7 @@
     getActivePresetIndex: () => Array.from(document.querySelectorAll('#sw button')).findIndex((b) => b.classList.contains('on')),
     getDialogCount: () => document.querySelectorAll('dialog').length,
     isCanvasFocused: () => Boolean(document.activeElement && document.activeElement.id === 'play'),
+    getFlavorNames: () => (window.PRESETS ? window.PRESETS.map((p) => p.n) : []),
     showToast: showToast
   };
 })();
