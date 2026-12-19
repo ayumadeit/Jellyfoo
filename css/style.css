@@ -1047,3 +1047,7 @@ kbd {
 .tools {
   margin-top: 4px;
 }
+
+.custom h2 {
+  line-height: 1.2;
+}
