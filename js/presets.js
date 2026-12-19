@@ -150,6 +150,8 @@ const PRESETS = [
   { n: 'Peach Nectar', c: '#FFC8A2', e: '#FF9AA2' }
 ,
   { n: 'Sea Glass', c: '#A2D2FF', e: '#BDE0FE' }
+,
+  { n: 'Berry Fizz', c: '#FF758F', e: '#FFB3C1' }
 ];
 
 window.PRESETS = Object.freeze(PRESETS);
