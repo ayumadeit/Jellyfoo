@@ -1023,3 +1023,7 @@ canvas {
 .hint {
   transition: opacity 0.3s ease, color 0.3s ease;
 }
+
+dialog h3 {
+  letter-spacing: -0.02em;
+}
