@@ -140,6 +140,8 @@ const PRESETS = [
   { n: 'Blueberry Milk', c: '#B8C0FF', e: '#E7C6FF' }
 ,
   { n: 'Melon Sorbet', c: '#FFCAD4', e: '#B5EAD7' }
+,
+  { n: 'Pistachio Mint', c: '#C7E8CA', e: '#DDF7E3' }
 ];
 
 window.PRESETS = Object.freeze(PRESETS);
