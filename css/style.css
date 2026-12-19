@@ -1051,3 +1051,9 @@ kbd {
 .custom h2 {
   line-height: 1.2;
 }
+
+@media (max-width: 480px) {
+  h1 {
+    font-size: 32px;
+  }
+}
