@@ -1057,3 +1057,9 @@ kbd {
     font-size: 32px;
   }
 }
+
+@media (max-width: 480px) {
+  .counter {
+    padding: 6px 12px;
+  }
+}
