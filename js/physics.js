@@ -351,6 +351,7 @@
     getClearcoatRoughness: () => mat.clearcoatRoughness,
     getSceneChildCount: () => scene.children.length,
     getMeshPosition: () => ({ x: mesh.position.x, y: mesh.position.y, z: mesh.position.z }),
+    getMeshRotationY: () => mesh.rotation.y,
     getPresetColors: () => ({
       color: '#' + targetColor.getHexString(),
       rim: '#' + targetRim.getHexString()
