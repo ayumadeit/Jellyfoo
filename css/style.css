@@ -1031,3 +1031,7 @@ dialog h3 {
 footer .ver {
   transition: background 0.2s ease, opacity 0.2s ease;
 }
+
+kbd:active {
+  transform: translateY(1px);
+}
