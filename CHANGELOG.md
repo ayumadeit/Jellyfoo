@@ -2,6 +2,12 @@
 
 All notable changes to **jellyfoo** are documented in this file.
 
+## [2.0.0] - 2026-12-19
+- Added 9 new pastel flavors (77 total)
+- Exposed `getSampleRate`, `getMeshPosition`, `getMeshRotationY`, `getFlavorNames`, and capability helpers
+- Refined mobile typography and counter/label spacing
+- Bumped service worker cache to `jellyfoo-v15`
+
 ## [1.9.0] - 2026-12-17
 - Added 8 new pastel flavors (68 total)
 - Exposed `getEmissiveIntensity`, `getClearcoatRoughness`, `getSceneChildCount`, `getActivePresetIndex`, `getDialogCount`, and `isCanvasFocused`
