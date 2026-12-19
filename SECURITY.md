@@ -10,6 +10,7 @@ If you discover any security issue (such as a dependency or CSP concern), please
 
 | Version | Supported |
 | :--- | :--- |
+| 2.0.x | Yes |
 | 1.9.x | Yes |
 | 1.8.x | Yes |
 | 1.7.x | Yes |
