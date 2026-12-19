@@ -1019,3 +1019,7 @@ canvas {
 .counter:hover {
   box-shadow: 0 6px 18px var(--shadow);
 }
+
+.hint {
+  transition: opacity 0.3s ease, color 0.3s ease;
+}
