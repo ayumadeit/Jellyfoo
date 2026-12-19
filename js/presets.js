@@ -148,6 +148,8 @@ const PRESETS = [
   { n: 'Lilac Mist', c: '#E2CFEA', e: '#A06CD5' }
 ,
   { n: 'Peach Nectar', c: '#FFC8A2', e: '#FF9AA2' }
+,
+  { n: 'Sea Glass', c: '#A2D2FF', e: '#BDE0FE' }
 ];
 
 window.PRESETS = Object.freeze(PRESETS);
