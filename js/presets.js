@@ -146,6 +146,8 @@ const PRESETS = [
   { n: 'Sunbeam', c: '#FFF3B0', e: '#FFE066' }
 ,
   { n: 'Lilac Mist', c: '#E2CFEA', e: '#A06CD5' }
+,
+  { n: 'Peach Nectar', c: '#FFC8A2', e: '#FF9AA2' }
 ];
 
 window.PRESETS = Object.freeze(PRESETS);
