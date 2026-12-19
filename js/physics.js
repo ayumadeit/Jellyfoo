@@ -350,6 +350,7 @@
     getEmissiveIntensity: () => mat.emissiveIntensity,
     getClearcoatRoughness: () => mat.clearcoatRoughness,
     getSceneChildCount: () => scene.children.length,
+    getMeshPosition: () => ({ x: mesh.position.x, y: mesh.position.y, z: mesh.position.z }),
     getPresetColors: () => ({
       color: '#' + targetColor.getHexString(),
       rim: '#' + targetRim.getHexString()
