@@ -346,6 +346,7 @@
     getDialogCount: () => document.querySelectorAll('dialog').length,
     isCanvasFocused: () => Boolean(document.activeElement && document.activeElement.id === 'play'),
     getFlavorNames: () => (window.PRESETS ? window.PRESETS.map((p) => p.n) : []),
+    isServiceWorkerSupported: () => ('serviceWorker' in navigator),
     showToast: showToast
   };
 })();
