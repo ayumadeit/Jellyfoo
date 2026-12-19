@@ -1011,3 +1011,7 @@ canvas {
     width: calc(100% - 16px);
   }
 }
+
+.counter {
+  will-change: transform;
+}
