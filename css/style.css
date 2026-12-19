@@ -1027,3 +1027,7 @@ canvas {
 dialog h3 {
   letter-spacing: -0.02em;
 }
+
+footer .ver {
+  transition: background 0.2s ease, opacity 0.2s ease;
+}
