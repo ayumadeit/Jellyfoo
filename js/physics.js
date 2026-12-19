@@ -352,6 +352,7 @@
     getSceneChildCount: () => scene.children.length,
     getMeshPosition: () => ({ x: mesh.position.x, y: mesh.position.y, z: mesh.position.z }),
     getMeshRotationY: () => mesh.rotation.y,
+    getRendererInfo: () => ({ pixelRatio: renderer.getPixelRatio() }),
     getPresetColors: () => ({
       color: '#' + targetColor.getHexString(),
       rim: '#' + targetRim.getHexString()
